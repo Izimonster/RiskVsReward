@@ -4,6 +4,8 @@ using UnityEngine;
 public class Collectible : MonoBehaviour
 {
     public SpawnManager spawnManager;
+    [Tooltip("This is the prefab that the collectible puts into the basket when touched")]
+    public GameObject basketCopy;
 
     private void Start()
     {
@@ -16,6 +18,12 @@ public class Collectible : MonoBehaviour
             Debug.Log("Collected!");
 
             spawnManager.SpawnObject();
+
+            var player = other.GetComponent<PlayerController>();
+            if (player != null)
+            {
+                player.AddToBasket(basketCopy);
+            }
             gameObject.SetActive(false);
         }
     }
