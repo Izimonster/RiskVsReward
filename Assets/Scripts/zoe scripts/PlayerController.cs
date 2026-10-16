@@ -8,6 +8,8 @@ public class PlayerController : MonoBehaviour
     private Rigidbody rb;
     private Vector2 moveInput;
 
+    public Transform basketPos;
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -44,5 +46,10 @@ public class PlayerController : MonoBehaviour
             rb.position +
             movement * moveSpeed * Time.fixedDeltaTime
         );
+    }
+
+    public void AddToBasket(GameObject toAdd)
+    {
+        Instantiate(toAdd, basketPos.position, Quaternion.identity);
     }
 }
