@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
@@ -7,6 +8,9 @@ public class GameManager : MonoBehaviour
     public int startingAttempts = 3;
 
     public TMP_Text collectiblesText;
+    public TMP_Text attemptsText;
+    public TMP_Text instructionsText;
+    public TMP_Text statusText;
 
     private int currentScore = 0;
     private int currentAttempts;
@@ -16,6 +20,10 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         currentAttempts = startingAttempts;
+
+        UpdateUI();
+
+        statusText.text = "";
     }
 
     public void AddScore()
@@ -24,6 +32,8 @@ public class GameManager : MonoBehaviour
             return;
 
         currentScore++;
+
+        UpdateUI();
 
         Debug.Log(
              "Score: " +
@@ -36,6 +46,12 @@ public class GameManager : MonoBehaviour
         {
             WinGame();
         }
+    }
+
+    void UpdateUI()
+    {
+        collectiblesText.text = "Current Collectibles: " + currentScore;
+        attemptsText.text = "Attempts Remaining: 3";
     }
 
     public void LoseAttempt()

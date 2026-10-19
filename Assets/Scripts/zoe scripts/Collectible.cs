@@ -4,6 +4,7 @@ using UnityEngine;
 public class Collectible : MonoBehaviour
 {
     public SpawnManager spawnManager;
+    public GameManager gameManager;
 
     private void Start()
     {
@@ -15,7 +16,9 @@ public class Collectible : MonoBehaviour
         {
             Debug.Log("Collected!");
 
+
             spawnManager.SpawnObject();
+            gameManager.AddScore();
 
             var basket = other.gameObject.GetComponent<BasketScript>();
             if (basket != null)
