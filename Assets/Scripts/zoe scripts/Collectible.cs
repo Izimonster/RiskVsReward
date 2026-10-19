@@ -9,14 +9,19 @@ public class Collectible : MonoBehaviour
     {
         spawnManager = FindFirstObjectByType<SpawnManager>();
     }
-    void OnTriggerEnter(Collider other)
+    public void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.gameObject.CompareTag("Player"))
         {
             Debug.Log("Collected!");
 
             spawnManager.SpawnObject();
-            gameObject.SetActive(false);
+
+            var basket = other.gameObject.GetComponent<BasketScript>();
+            if (basket != null)
+            {
+                this.transform.position = basket.basketPos.position;
+            }
         }
     }
 }
