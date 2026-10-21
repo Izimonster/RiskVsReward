@@ -9,6 +9,7 @@ public class Collectible : MonoBehaviour
     private void Start()
     {
         spawnManager = FindFirstObjectByType<SpawnManager>();
+        gameManager = FindFirstObjectByType<GameManager>();
     }
     public void OnTriggerEnter(Collider other)
     {
