@@ -50,7 +50,7 @@ public class GameManager : MonoBehaviour
 
     void UpdateUI()
     {
-        collectiblesText.text = "Current Collectibles: " + currentScore;
+        collectiblesText.text = "Collectibles Turned In: " + currentScore;
         attemptsText.text = "Attempts Remaining: 3";
     }
 

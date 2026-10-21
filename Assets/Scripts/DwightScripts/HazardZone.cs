@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class HazardZone : MonoBehaviour
@@ -10,5 +11,15 @@ public class HazardZone : MonoBehaviour
             Debug.Log("Energy Core lost!");
             core.ResetCore();
         }
+        PlayerController player = other.gameObject.GetComponent<PlayerController>();
+        if (player != null)
+        {
+            Debug.Log("oof ow my bones");
+            player.Ouchie();
+        }
+    }
+
+    private void OnCollisionEnter(Collision other)
+    {
     }
 }
