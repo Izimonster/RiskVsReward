@@ -8,9 +8,12 @@ public class PlayerController : MonoBehaviour
     private Rigidbody rb;
     private Vector2 moveInput;
 
+    private Vector3 startingPos;
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        startingPos = transform.position;
     }
 
     void Update()
@@ -44,5 +47,11 @@ public class PlayerController : MonoBehaviour
             rb.position +
             movement * moveSpeed * Time.fixedDeltaTime
         );
+    }
+
+    public void Ouchie()
+    {
+        FindFirstObjectByType<GameManager>().LoseAttempt();
+        transform.position = startingPos;
     }
 }

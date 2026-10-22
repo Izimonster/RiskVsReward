@@ -9,6 +9,7 @@ public class Collectible : MonoBehaviour
     private void Start()
     {
         spawnManager = FindFirstObjectByType<SpawnManager>();
+        gameManager = FindFirstObjectByType<GameManager>();
     }
     public void OnTriggerEnter(Collider other)
     {
@@ -18,13 +19,24 @@ public class Collectible : MonoBehaviour
 
 
             spawnManager.SpawnObject();
-            gameManager.AddScore();
 
-            var basket = other.gameObject.GetComponent<BasketScript>();
+            var basket = other.gameObject.GetComponentInParent<BasketScript>();
             if (basket != null)
             {
                 this.transform.position = basket.basketPos.position;
             }
         }
+
+        if (other.gameObject.CompareTag("Goal"))
+        {
+            TurnIn();
+        }
+    }
+
+    public void TurnIn()
+    {
+        GetComponent<Rigidbody>().AddForce(new Vector3(0, 100, 0));
+        Destroy(this.gameObject, 1f);
+        gameManager.AddScore();
     }
 }

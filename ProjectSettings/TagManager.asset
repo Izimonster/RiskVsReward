@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Hazard
+  - Goal
+  - Treasure
   layers:
   - Default
   - TransparentFX
