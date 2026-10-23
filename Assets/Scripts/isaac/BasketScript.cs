@@ -1,4 +1,6 @@
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class BasketScript : MonoBehaviour
 {
@@ -7,7 +9,15 @@ public class BasketScript : MonoBehaviour
 
     public Transform basketPos;
 
-    // Update is called once per frame
+    public Rigidbody rb;
+
+    public float flingForce = 1f;
+
+    private void Awake()
+    {
+        rb =  GetComponent<Rigidbody>();
+    }
+    
     void Update()
     {
         transform.localRotation = Quaternion.Euler(
@@ -20,5 +30,10 @@ public class BasketScript : MonoBehaviour
     public void AddToBasket(GameObject toAdd)
     {
         Instantiate(toAdd, basketPos.position, Quaternion.identity);
+    }
+
+    public void FlingBasket()
+    {
+        rb.AddForce(Vector3.one * Random.Range(-1, 1) * flingForce);
     }
 }

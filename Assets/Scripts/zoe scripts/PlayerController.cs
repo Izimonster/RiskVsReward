@@ -3,18 +3,28 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    public GameManager gameManager;
     public float moveSpeed = 5f;
 
     private Rigidbody rb;
     private Vector2 moveInput;
 
+    private Vector3 startingPos;
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        startingPos = transform.position;
     }
 
     void Update()
     { 
+        if (!gameManager.isPlaying)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
+
         float horizontal = 0f;
         float vertical = 0f;
 
@@ -44,5 +54,11 @@ public class PlayerController : MonoBehaviour
             rb.position +
             movement * moveSpeed * Time.fixedDeltaTime
         );
+    }
+
+    public void Ouchie()
+    {
+        FindFirstObjectByType<GameManager>().LoseAttempt();
+        transform.position = startingPos;
     }
 }
