@@ -1,12 +1,16 @@
 using UnityEngine;
 using TMPro;
+using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
-    public int targetScore = 3;
-    public int startingAttempts = 3;
+    public int targetScore = 14;
+    public int startingAttempts = 5;
 
     public TMP_Text collectiblesText;
+    public TMP_Text attemptsText;
+    public TMP_Text instructionsText;
+    public TMP_Text statusText;
 
     private int currentScore = 0;
     private int currentAttempts;
@@ -16,6 +20,10 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         currentAttempts = startingAttempts;
+
+        UpdateUI();
+
+        statusText.text = "";
     }
 
     public void AddScore()
@@ -24,6 +32,8 @@ public class GameManager : MonoBehaviour
             return;
 
         currentScore++;
+
+        UpdateUI();
 
         Debug.Log(
              "Score: " +
@@ -38,12 +48,30 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    void UpdateUI()
+    {
+        collectiblesText.text = "Collectibles Turned In: " + currentScore + " / " + targetScore;
+        attemptsText.text = "Attempts Remaining: " + currentAttempts;
+
+        if(!isPlaying && currentScore == targetScore)
+        {
+            statusText.text = "YOU WIN!!!";
+        }
+
+        if(!isPlaying && currentAttempts == 0)
+        {
+            statusText.text = "You lose...";
+        }
+    }
+
     public void LoseAttempt()
     {
         if (!isPlaying)
             return;
 
         currentAttempts--;
+
+        UpdateUI();
 
         Debug.Log(
              "Attempts: " +
@@ -61,6 +89,7 @@ public class GameManager : MonoBehaviour
         isPlaying = false;
 
         Debug.Log("YOU WIN!");
+        UpdateUI();
     }
 
     void LoseGame()
@@ -68,5 +97,6 @@ public class GameManager : MonoBehaviour
         isPlaying = false;
 
         Debug.Log("GAME OVER");
+        UpdateUI();
     }
 }

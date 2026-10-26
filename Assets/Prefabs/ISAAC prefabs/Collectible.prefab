@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: -5}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -127,7 +127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
   spawnManager: {fileID: 0}
-  basketCopy: {fileID: 3158789505484325969, guid: 7c7c5b590402ff846a3fd4d51ffbff02, type: 3}
+  gameManager: {fileID: 0}
 --- !u!54 &1629820523503976578
 Rigidbody:
   m_ObjectHideFlags: 0
