@@ -17,7 +17,7 @@ public class BasketScript : MonoBehaviour
     
     [Header("Tweakable Settings")]
     [SerializeField] private float smoothSpeed = 15f;
-    [SerializeField] private float offsetFromPlayer = 2f;
+    [SerializeField] private float maxOffsetFromPlayer = 2f;
 
     [SerializeField] private float offsetFromGround = 1f;
     [SerializeField] private float offsetFromGroundHeldDown = 0f;
@@ -42,13 +42,12 @@ public class BasketScript : MonoBehaviour
         if (ground.Raycast(ray, out float enter))
         {
             Vector3 mouseWorld = ray.GetPoint(enter);
-            Vector3 dir = (mouseWorld - playerPos.position).normalized;
 
             float verticalOffset = Mouse.current.leftButton.isPressed 
                 ? offsetFromGroundHeldDown 
                 : offsetFromGround;
 
-            Vector3 targetPos = playerPos.position + (dir * offsetFromPlayer) + (Vector3.up * verticalOffset);
+            Vector3 targetPos = playerPos.position + Vector3.ClampMagnitude(mouseWorld - playerPos.position, maxOffsetFromPlayer) + (Vector3.up * verticalOffset);
 
             transform.position = Vector3.Lerp(transform.position, targetPos, smoothSpeed * Time.deltaTime);
         }

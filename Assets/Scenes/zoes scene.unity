@@ -606,11 +606,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7116836564792379826, guid: 2ac40a2ddf292c24f981a6358f9fe551, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7116836564792379826, guid: 2ac40a2ddf292c24f981a6358f9fe551, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.31
+      value: -6.464251
       objectReference: {fileID: 0}
     - target: {fileID: 7116836564792379826, guid: 2ac40a2ddf292c24f981a6358f9fe551, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3787,9 +3787,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10a0d710ec46fe24bb178b1099076f09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketScript
+  playerPos: {fileID: 0}
   clampLowerBounds: {x: -60, y: -9999, z: -60}
   clampUpperBounds: {x: 60, y: 9999, z: 60}
   basketPos: {fileID: 1684872850}
+  rb: {fileID: 0}
+  flingForce: 1
+  smoothSpeed: 15
+  offsetFromPlayer: 2
+  offsetFromGround: 1
+  offsetFromGroundHeldDown: 0
 --- !u!54 &2102762910
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -3873,6 +3880,10 @@ PrefabInstance:
     - target: {fileID: 7777107391686169979, guid: 37bf82893110cae479d220d4029f5fd9, type: 3}
       propertyPath: m_Name
       value: Basket
+      objectReference: {fileID: 0}
+    - target: {fileID: 7777107391686169979, guid: 37bf82893110cae479d220d4029f5fd9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -3,7 +3,22 @@ guid: 5cb8218977aa27249b199626f2989d0e
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Exoskeleton
+    second: {fileID: 2100000, guid: dd3c4ac95972c8242b09aeb50ece9049, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eyes
+    second: {fileID: 2100000, guid: 65635a02cd0a4444189d8c1ebdc11980, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Legs
+    second: {fileID: 2100000, guid: c7e2cc89d5b24c34094e1b32f57e374a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

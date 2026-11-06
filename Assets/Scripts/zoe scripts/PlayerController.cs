@@ -7,8 +7,13 @@ public class PlayerController : MonoBehaviour
 
     private Rigidbody rb;
     private Vector2 moveInput;
+    private Vector3 movement;
 
     private Vector3 startingPos;
+
+    private Quaternion targetRot;
+    public float rotationEasingSpeed = 0.2f;
+    private float currentEasingDistance;
 
     void Start()
     {
@@ -34,20 +39,38 @@ public class PlayerController : MonoBehaviour
             vertical = 1f;
 
         moveInput = new Vector2(horizontal, vertical);
+
+        // rotation lerping logic
+
+        if (transform.rotation != Quaternion.LookRotation(movement))
+        {
+            targetRot = Quaternion.Lerp(transform.rotation, Quaternion.LookRotation(movement), currentEasingDistance);
+            if (currentEasingDistance < rotationEasingSpeed)
+            {
+                currentEasingDistance += Time.deltaTime;
+            }
+        }
+        else
+        {
+            currentEasingDistance = 0f;
+        }
+
+        transform.rotation = targetRot;
     }
 
     void FixedUpdate()
     {
-        Vector3 movement =
-            new Vector3(moveInput.x, 0f, moveInput.y);
+        movement = new Vector3(moveInput.x, 0f, moveInput.y);
 
         movement = movement.normalized;
+
 
         rb.MovePosition(
             rb.position +
             movement * moveSpeed * Time.fixedDeltaTime
         );
     }
+
 
     public void Ouchie()
     {
