@@ -8,11 +8,12 @@ public class PlayerController : MonoBehaviour
     private Rigidbody rb;
     private Vector2 moveInput;
 
-    public Transform basketPos;
+    private Vector3 startingPos;
 
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        startingPos = transform.position;
     }
 
     void Update()
@@ -48,8 +49,9 @@ public class PlayerController : MonoBehaviour
         );
     }
 
-    public void AddToBasket(GameObject toAdd)
+    public void Ouchie()
     {
-        Instantiate(toAdd, basketPos.position, Quaternion.identity);
+        FindFirstObjectByType<GameManager>().LoseAttempt();
+        transform.position = startingPos;
     }
 }

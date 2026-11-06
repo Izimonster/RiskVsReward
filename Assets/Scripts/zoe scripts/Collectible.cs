@@ -1,30 +1,71 @@
+using System;
 using JetBrains.Annotations;
 using UnityEngine;
 
 public class Collectible : MonoBehaviour
 {
     public SpawnManager spawnManager;
-    [Tooltip("This is the prefab that the collectible puts into the basket when touched")]
-    public GameObject basketCopy;
+    public GameManager gameManager;
 
+    private bool collected = false;
+
+    public float cooldown = 1f;
+    private bool onCooldown = false;
+    private float currentCooldown = 0f;
     private void Start()
     {
         spawnManager = FindFirstObjectByType<SpawnManager>();
+        gameManager = FindFirstObjectByType<GameManager>();
     }
-    void OnTriggerEnter(Collider other)
+
+    private void FixedUpdate()
     {
-        if (other.CompareTag("Player"))
+        if (onCooldown)
+        {
+            currentCooldown -= Time.fixedDeltaTime;
+            if (currentCooldown <= 0)
+            {
+                onCooldown = false;
+            }
+        }
+    }
+
+    public void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Basket"))
         {
             Debug.Log("Collected!");
 
-            spawnManager.SpawnObject();
-
-            var player = other.GetComponent<PlayerController>();
-            if (player != null)
+            if (!collected)
             {
-                player.AddToBasket(basketCopy);
+                var basket = other.gameObject.GetComponentInParent<BasketScript>();
+                if (basket != null)
+                {
+                    this.transform.position = basket.basketPos.position;
+                    this.transform.parent = basket.transform;
+                    collected = true;
+                }
             }
-            gameObject.SetActive(false);
         }
+
+        if (other.gameObject.CompareTag("Goal"))
+        {
+            TurnIn();
+        }
+    }
+
+    public void OnTriggerExit(Collider other)
+    {
+        onCooldown = true;
+        currentCooldown = cooldown;
+        collected = false;
+        transform.parent = null;
+    }
+
+    public void TurnIn()
+    {
+        GetComponent<Rigidbody>().AddForce(new Vector3(0, 100, 0));
+        Destroy(this.gameObject, 1f);
+        gameManager.AddScore();
     }
 }
