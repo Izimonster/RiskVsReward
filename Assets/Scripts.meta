@@ -1,5 +1,13 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
+<<<<<<< Updated upstream
+=======
+guid: 066abc9f87ca51847b237f31b40fdcd9
+>>>>>>> 48dfaf85d56e2ede7ee4e4b96aa3a8085c4048e3
 guid: f44168ed949459640ae3268bac89eea8
+=======
+guid: b055833f5ed9b8c459df086b2b5c30e5
+>>>>>>> Stashed changes
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
