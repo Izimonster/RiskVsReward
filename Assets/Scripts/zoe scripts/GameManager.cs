@@ -4,6 +4,7 @@ using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
+    public GameUIController gameUI;
     public int targetScore = 14;
     public int startingAttempts = 5;
 
@@ -56,11 +57,13 @@ public class GameManager : MonoBehaviour
         if(!isPlaying && currentScore == targetScore)
         {
             statusText.text = "YOU WIN!!!";
+            gameUI.TriggerGameOver();
         }
 
         if(!isPlaying && currentAttempts == 0)
         {
             statusText.text = "You lose...";
+            gameUI.TriggerGameOver();
         }
     }
 
