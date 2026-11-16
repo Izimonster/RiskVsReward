@@ -511,8 +511,8 @@ MonoBehaviour:
 
     Objective
 
-    Fill your basket and return home
-    safely!
+    Fill your basket as much as possible
+    without spilling or getting hurt!
 
 '
   m_isRightToLeft: 0
@@ -6998,17 +6998,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7443f073c6d0f30478a86ed499495726, type: 3}
---- !u!114 &1312566023 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8052221984381943221, guid: 15a7d7ea5b207344f9671ea9b7f1bafd, type: 3}
-  m_PrefabInstance: {fileID: 6284538193238396402}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &1313074967
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8113,12 +8102,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f746182e131ce342b7043695f369bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  gameUI: {fileID: 0}
+  gameUI: {fileID: 1806591655}
   targetScore: 14
   startingAttempts: 5
   collectiblesText: {fileID: 1814262851}
   attemptsText: {fileID: 694068174}
-  instructionsText: {fileID: 1312566023}
+  instructionsText: {fileID: 0}
   statusText: {fileID: 1079974015}
   isPlaying: 1
 --- !u!4 &1755305831
@@ -10481,7 +10470,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10a0d710ec46fe24bb178b1099076f09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketScript
-  gameManager: {fileID: 0}
   clampLowerBounds: {x: -60, y: -9999, z: -60}
   clampUpperBounds: {x: 60, y: 9999, z: 60}
   basketPos: {fileID: 1684872850}
@@ -10905,7 +10893,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5507571516446810077, guid: 15a7d7ea5b207344f9671ea9b7f1bafd, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 15a7d7ea5b207344f9671ea9b7f1bafd, type: 3}

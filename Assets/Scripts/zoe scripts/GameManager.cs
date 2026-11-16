@@ -57,13 +57,13 @@ public class GameManager : MonoBehaviour
         if(!isPlaying && currentScore == targetScore)
         {
             statusText.text = "YOU WIN!!!";
-            gameUI.TriggerGameOver();
+            gameUI.TriggerGameOver(true);
         }
 
         if(!isPlaying && currentAttempts == 0)
         {
             statusText.text = "You lose...";
-            gameUI.TriggerGameOver();
+            gameUI.TriggerGameOver(false);
         }
     }
 

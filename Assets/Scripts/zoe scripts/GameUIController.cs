@@ -78,8 +78,17 @@ public class GameUIController : MonoBehaviour
         playImmediatelyAfterReload = false;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
-    public void TriggerGameOver()
+    public void TriggerGameOver(bool winning)
     {
+        if (winning)
+        {
+            gameOverDetailText.text = "YOU WIN!!!";
+        }
+        if (!winning)
+        {
+            gameOverDetailText.text = "You lose...";
+        }
+
         SetState(GameState.GameOver);
     }
     public void QuitGame()
