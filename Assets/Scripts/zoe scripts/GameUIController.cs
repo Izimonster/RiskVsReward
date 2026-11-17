@@ -5,6 +5,10 @@ using TMPro;
 public class GameUIController : MonoBehaviour
 {
     public enum GameState { Menu, Playing, Paused, GameOver }
+    public TMP_Text collectiblesText;
+    public TMP_Text attemptsText;
+
+    public TMP_Text statusText;
     public GameObject mainMenuPanel;
     public GameObject pausePanel;
     public GameObject gameOverPanel;
@@ -91,6 +95,13 @@ public class GameUIController : MonoBehaviour
 
         SetState(GameState.GameOver);
     }
+
+    public void PlayingUI(int score, int target, int attempts)
+    {
+        collectiblesText.text = "Collectibles Turned In: " + score + " / " + target;
+        attemptsText.text = "Attempts Remaining: " + attempts;
+    }
+
     public void QuitGame()
     {
 #if UNITY_EDITOR
