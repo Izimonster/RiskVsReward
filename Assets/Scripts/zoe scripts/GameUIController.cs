@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -17,6 +18,8 @@ public class GameUIController : MonoBehaviour
     public GameState state = GameState.Menu;
     private static bool playImmediatelyAfterReload = false;
     private bool showingInstructions;
+
+    public List<GameObject> stuffToEnableWhenTheGameStarts;
     void Awake()
     {
         // Pause before the first physics update in this scene.
@@ -47,7 +50,15 @@ public class GameUIController : MonoBehaviour
         if (howToPlayPanel != null)
             howToPlayPanel.SetActive(false);
     }
-    public void PlayGame() { SetState(GameState.Playing); }
+
+    public void PlayGame()
+    {
+        SetState(GameState.Playing);
+        foreach (GameObject inst in stuffToEnableWhenTheGameStarts)
+        {
+            inst.SetActive(true);
+        }
+    }
     public void PauseGame()
     {
         if (state == GameState.Playing) SetState(GameState.Paused);
