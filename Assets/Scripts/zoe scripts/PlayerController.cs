@@ -18,7 +18,7 @@ public class PlayerController : MonoBehaviour
         [HideInInspector] public float stepProgress;
     }
 
-    [Header("Setup")]
+    [Header("Leg Stuff")]
     public SpiderLeg[] legs;
     public LayerMask groundMask = ~0;
     public float raycastOriginHeight = 0.6f;

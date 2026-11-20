@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class DayNightCycle : MonoBehaviour
@@ -13,6 +14,8 @@ public class DayNightCycle : MonoBehaviour
     public Gradient ambientColorGradient;
     public Gradient fogColorGradient;
 
+    public TextMeshProUGUI timeOfDayText;
+
     void Update()
     {
         timeOfDay += Time.deltaTime / dayDurationInSeconds;
@@ -22,6 +25,10 @@ public class DayNightCycle : MonoBehaviour
         }
 
         UpdateLighting();
+
+        var hour = Mathf.Floor(timeOfDay * 12);
+        var minutes = Mathf.Floor((timeOfDay * 12) % hour * 60);
+        timeOfDayText.text = hour.ToString("00") + ":" + Mathf.Floor(minutes).ToString("00") + (timeOfDay <= 0.5 ? " AM" : " PM");
     }
 
     void UpdateLighting()
