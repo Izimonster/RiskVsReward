@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    public GameManager gameManager;
     public float moveSpeed = 5f;
 
     private Rigidbody rb;
@@ -23,6 +24,12 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     { 
+        if (!gameManager.isPlaying)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
+
         float horizontal = 0f;
         float vertical = 0f;
 
