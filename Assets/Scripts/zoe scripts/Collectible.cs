@@ -1,3 +1,4 @@
+using System;
 using JetBrains.Annotations;
 using UnityEngine;
 
@@ -6,24 +7,44 @@ public class Collectible : MonoBehaviour
     public SpawnManager spawnManager;
     public GameManager gameManager;
 
+    private bool collected = false;
+
+    public float cooldown = 1f;
+    private bool onCooldown = false;
+    private float currentCooldown = 0f;
     private void Start()
     {
         spawnManager = FindFirstObjectByType<SpawnManager>();
         gameManager = FindFirstObjectByType<GameManager>();
     }
+
+    private void FixedUpdate()
+    {
+        if (onCooldown)
+        {
+            currentCooldown -= Time.fixedDeltaTime;
+            if (currentCooldown <= 0)
+            {
+                onCooldown = false;
+            }
+        }
+    }
+
     public void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Player"))
+        if (other.gameObject.CompareTag("Basket"))
         {
             Debug.Log("Collected!");
 
-
-            spawnManager.SpawnObject();
-
-            var basket = other.gameObject.GetComponentInParent<BasketScript>();
-            if (basket != null)
+            if (!collected)
             {
-                this.transform.position = basket.basketPos.position;
+                var basket = other.gameObject.GetComponentInParent<BasketScript>();
+                if (basket != null)
+                {
+                    this.transform.position = basket.basketPos.position;
+                    this.transform.parent = basket.transform;
+                    collected = true;
+                }
             }
         }
 
@@ -31,6 +52,14 @@ public class Collectible : MonoBehaviour
         {
             TurnIn();
         }
+    }
+
+    public void OnTriggerExit(Collider other)
+    {
+        onCooldown = true;
+        currentCooldown = cooldown;
+        collected = false;
+        transform.parent = null;
     }
 
     public void TurnIn()
