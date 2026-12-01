@@ -32,6 +32,9 @@ public class PlayerController : MonoBehaviour
     private Vector2 moveInput;
     private Vector3 movement;
 
+    public AudioClip movementSound;
+    private AudioSource playerAudio;
+
     private Vector3 startingPos;
 
     private Quaternion targetRot;
@@ -49,6 +52,8 @@ public class PlayerController : MonoBehaviour
             leg.desiredPos = GetGroundPoint(transform.TransformPoint(leg.restLocalPosition));
             leg.target.position = leg.desiredPos;
         }
+
+        playerAudio = GetComponent<AudioSource>();
     }
 
     void Update()
@@ -63,16 +68,28 @@ public class PlayerController : MonoBehaviour
         float vertical = 0f;
 
         if (Keyboard.current.aKey.isPressed)
+        {
             horizontal = -1f;
+            playerAudio.PlayOneShot(movementSound, 1.0f);
+        }
 
         if (Keyboard.current.dKey.isPressed)
+        {
             horizontal = 1f;
+            playerAudio.PlayOneShot(movementSound, 1.0f);
+        }
 
         if (Keyboard.current.sKey.isPressed)
+        {
             vertical = -1f;
+            playerAudio.PlayOneShot(movementSound, 1.0f);
+        }
 
         if (Keyboard.current.wKey.isPressed)
+        {
             vertical = 1f;
+            playerAudio.PlayOneShot(movementSound, 1.0f);
+        }
 
         moveInput = new Vector2(horizontal, vertical);
 
