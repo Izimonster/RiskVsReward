@@ -6,6 +6,7 @@ public class Collectible : MonoBehaviour
 {
     public SpawnManager spawnManager;
     public GameManager gameManager;
+    public GameUIController gameUI;
 
     private bool collected = false;
 
@@ -44,6 +45,7 @@ public class Collectible : MonoBehaviour
                     this.transform.position = basket.basketPos.position;
                     this.transform.parent = basket.transform;
                     collected = true;
+                    gameUI.UpdateCollectible(true);
                 }
             }
         }
@@ -60,6 +62,7 @@ public class Collectible : MonoBehaviour
         currentCooldown = cooldown;
         collected = false;
         transform.parent = null;
+        gameUI.UpdateCollectible(false);
     }
 
     public void TurnIn()
