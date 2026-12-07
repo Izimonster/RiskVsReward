@@ -699,7 +699,6 @@ MonoBehaviour:
   clampUpperBounds: {x: 60, y: 9999, z: 60}
   basketPos: {fileID: 1201806122}
   rb: {fileID: 0}
-  gameUI: {fileID: 0}
   flingForce: 1
   followStiffness: 45
   damping: 10
@@ -9151,7 +9150,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.01
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -16571,6 +16570,7 @@ GameObject:
   - component: {fileID: 1982115830}
   - component: {fileID: 1982115829}
   - component: {fileID: 1982115828}
+  - component: {fileID: 1982115832}
   m_Layer: 0
   m_Name: PlayerCamera
   m_TagString: Untagged
@@ -16668,6 +16668,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1982115832
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1982115827}
+  m_Enabled: 1
 --- !u!1 &1987588708
 GameObject:
   m_ObjectHideFlags: 0
