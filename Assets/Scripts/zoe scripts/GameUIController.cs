@@ -32,6 +32,9 @@ public class GameUIController : MonoBehaviour
     public Image collectible2;
     public Image collectible3;
 
+    public Image winBug;
+    public Image loseBug;
+
     public GameState state = GameState.Menu;
     private static bool playImmediatelyAfterReload = false;
     private bool showingInstructions;
@@ -52,6 +55,9 @@ public class GameUIController : MonoBehaviour
         collectible1.enabled = false;
         collectible2.enabled = false;
         collectible3.enabled = false;
+
+        winBug.enabled = false;
+        loseBug.enabled = false;
     }
     void Update()
     {
@@ -124,10 +130,12 @@ public class GameUIController : MonoBehaviour
         if (winning)
         {
             gameOverDetailText.text = "YOU WIN!!!";
+            winBug.enabled = true;
         }
         if (!winning)
         {
             gameOverDetailText.text = "You lose...";
+            loseBug.enabled = true;
         }
 
         SetState(GameState.GameOver);
@@ -135,7 +143,7 @@ public class GameUIController : MonoBehaviour
 
     public void PlayingUI(int score, int target, int attempts)
     {
-        collectiblesText.text = "Collectibles Turned In: " + score + " / " + target;
+        collectiblesText.text = score + " / " + target;
         attemptsText.text = "Attempts Remaining: " + attempts;
         if (attempts < 5)
         {
