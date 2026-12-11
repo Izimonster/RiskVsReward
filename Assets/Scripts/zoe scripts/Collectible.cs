@@ -46,15 +46,19 @@ public class Collectible : MonoBehaviour
             currentCooldown = cooldown;
             collected = false;
             transform.parent = null;
-            FindFirstObjectByType<GameUIController>().UpdateCollectible(false);
         }
     }
 
     public void TurnIn()
     {
-        GetComponent<Rigidbody>().AddForce(new Vector3(0, 100, 0));
+        transform.SetParent(null, true);
+        if (TryGetComponent<Rigidbody>(out var itemRb))
+        {
+            itemRb.isKinematic = false;
+            itemRb.AddForce(new Vector3(0, 100, 0));
+        }
         Destroy(this.gameObject, 1f);
-        gameManager.AddScore();
-        spawnManager.SpawnObject();
+        if (gameManager != null) gameManager.AddScore();
+        if (spawnManager != null) spawnManager.SpawnObject();
     }
 }
