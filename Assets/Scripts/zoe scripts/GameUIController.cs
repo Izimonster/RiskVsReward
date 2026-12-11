@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using TMPro;
+using UnityEngine.UI;
 public class GameUIController : MonoBehaviour
 {
     public enum GameState { Menu, Playing, Paused, GameOver }
@@ -15,6 +16,25 @@ public class GameUIController : MonoBehaviour
     public GameObject gameOverPanel;
     public GameObject howToPlayPanel;
     public TMP_Text gameOverDetailText;
+
+    public Image fullHeartOne;
+    public Image fullHeartTwo;
+    public Image fullHeartThree;
+    public Image fullHeartFour;
+    public Image fullHeartFive;
+    public Image emptyHeartOne;
+    public Image emptyHeartTwo;
+    public Image emptyHeartThree;
+    public Image emptyHeartFour;
+    public Image emptyHeartFive;
+
+    public Image collectible1;
+    public Image collectible2;
+    public Image collectible3;
+
+    public Image winBug;
+    public Image loseBug;
+
     public GameState state = GameState.Menu;
     private static bool playImmediatelyAfterReload = false;
     private bool showingInstructions;
@@ -26,6 +46,18 @@ public class GameUIController : MonoBehaviour
         bool startPlaying = playImmediatelyAfterReload;
         playImmediatelyAfterReload = false;
         SetState(startPlaying ? GameState.Playing : GameState.Menu);
+        emptyHeartOne.enabled = false;
+        emptyHeartTwo.enabled = false;  
+        emptyHeartThree.enabled = false;
+        emptyHeartFour.enabled = false;
+        emptyHeartFive.enabled = false;
+
+        collectible1.enabled = false;
+        collectible2.enabled = false;
+        collectible3.enabled = false;
+
+        winBug.enabled = false;
+        loseBug.enabled = false;
     }
     void Update()
     {
@@ -100,10 +132,12 @@ public class GameUIController : MonoBehaviour
         if (winning)
         {
             gameOverDetailText.text = "YOU WIN!!!";
+            winBug.enabled = true;
         }
         if (!winning)
         {
             gameOverDetailText.text = "You lose...";
+            loseBug.enabled = true;
         }
 
         SetState(GameState.GameOver);
@@ -111,10 +145,63 @@ public class GameUIController : MonoBehaviour
 
     public void PlayingUI(int score, int target, int attempts)
     {
-        collectiblesText.text = "Collectibles Turned In: " + score + " / " + target;
+        collectiblesText.text = score + " / " + target;
         attemptsText.text = "Attempts Remaining: " + attempts;
+        if (attempts < 5)
+        {
+            emptyHeartFive.enabled = true;
+        }
+        if (attempts < 4)
+        {
+            emptyHeartFour.enabled = true;
+        }
+        if (attempts < 3)
+        {
+            emptyHeartThree.enabled = true;
+        }
+        if (attempts < 2)
+        {
+            emptyHeartTwo.enabled = true;
+        }
+        if (attempts < 1)
+        {
+            emptyHeartOne.enabled = true;
+        }
     }
 
+    public void UpdateCollectible(bool updateType)
+    {
+        if (updateType)
+        {
+            if(collectible1.enabled == false)
+            {
+                collectible1.enabled = true;
+            }
+            else if(collectible2.enabled == false)
+            {
+                collectible2.enabled = true;
+            }
+            else if(collectible3.enabled == false)
+            {
+                collectible3.enabled = true;
+            }
+        }
+        if (!updateType)
+        {
+            if(collectible3.enabled == true)
+            {
+                collectible3.enabled = false;
+            }
+            else if(collectible2.enabled == true)
+            {
+                collectible2.enabled = false;
+            }
+            else if(collectible1.enabled == true)
+            {
+                collectible1.enabled = false;
+            }
+        }
+    }
     public void QuitGame()
     {
 #if UNITY_EDITOR
