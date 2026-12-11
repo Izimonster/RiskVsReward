@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd7a9a173ab93644a1354179a7987ab, type: 3}
+  m_Name: 07 Clicks Flashlight
+  m_EditorClassIdentifier: Febucci.DialogueSoundsTk.Runtime::Febucci.DialogueSounds.SoundClips.SoundClipAsset
+  clip:
+    rid: 4472000079054766274
+  references:
+    version: 2
+    RefIds:
+    - rid: 4472000079054766274
+      type: {class: SelectorSoundClip, ns: Febucci.DialogueSounds.SoundClips, asm: Febucci.DialogueSoundsTk.Runtime}
+      data:
+        settings:
+          sharedSettings: {fileID: 0}
+          bound:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        clips:
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 3a1473ea882d1864c9873013adac1fc1, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: e1ca6ab09380ad243864dd2388da387b, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 19074c38d8201634ba069d47a5417d23, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 0574e18c050e2ce49bba67f76ad6baee, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 438e99f2a412eec4c8dc2e8fb60611c7, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        mode: 2
+        clipWeights:
+        - 1
+        - 1
+        - 1
+        - 1
+        - 1

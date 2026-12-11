@@ -58,6 +58,8 @@ public class GameUIController : MonoBehaviour
         {
             inst.SetActive(true);
         }
+        
+        FindFirstObjectByType<DialogueDriver>().ShowDialogue("MOTHER is hungry.");
     }
     public void PauseGame()
     {

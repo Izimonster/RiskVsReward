@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5f374f4a92ea4bb4b55a16bb08333ba1
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/SoundPlayer/DialogueSoundPlayerDrawer.cs
+  uploadId: 1032194

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f2b581bfa67d34d41b140e1fad6b5ad9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Vox/01 Vox
+    Simple.asset
+  uploadId: 1032194

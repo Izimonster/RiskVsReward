@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 72cc18e47da56474c8f12559c4e571c6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Clips/SoundClipAssetDrawer.cs
+  uploadId: 1032194

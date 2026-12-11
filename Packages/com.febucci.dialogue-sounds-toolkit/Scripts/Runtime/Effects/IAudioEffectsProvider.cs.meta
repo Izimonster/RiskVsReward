@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: e8b6a01fba1840b6b585efcf60fc34d9
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/IAudioEffectsProvider.cs
+  uploadId: 1032194

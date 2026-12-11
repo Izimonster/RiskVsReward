@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd7a9a173ab93644a1354179a7987ab, type: 3}
+  m_Name: 06 Keyboard
+  m_EditorClassIdentifier: Febucci.DialogueSoundsTk.Runtime::Febucci.DialogueSounds.SoundClips.SoundClipAsset
+  clip:
+    rid: 4472000242671681749
+  references:
+    version: 2
+    RefIds:
+    - rid: 4472000242671681749
+      type: {class: ParallelSoundClip, ns: Febucci.DialogueSounds.SoundClips, asm: Febucci.DialogueSoundsTk.Runtime}
+      data:
+        settings:
+          sharedSettings: {fileID: 0}
+          bound:
+            useRandomVolumeRange: 0
+            volumeDecibels: -3
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        clips:
+        - delay: 0
+          audioClip: {fileID: 0}
+          sharedClip: {fileID: 11400000, guid: c0d85c32dad7ab54690e682c3e5ffe7d, type: 2}
+          settings:
+            useRandomVolumeRange: 1
+            volumeDecibels: -12.110125
+            _volumeRangeMinDecibels: -24.899347
+            _volumeRangeMaxDecibels: -16.317593
+            useRandomPitchRange: 1
+            pitchSemitones: 0.047999382
+            _pitchRangeMinSemitones: 0.78578854
+            _pitchRangeMaxSemitones: 2.518467
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 0}
+          sharedClip: {fileID: 11400000, guid: ac7b5a34787ce044d8c5ffa58f7f5191, type: 2}
+          settings:
+            useRandomVolumeRange: 1
+            volumeDecibels: -12.55328
+            _volumeRangeMinDecibels: -13.420025
+            _volumeRangeMaxDecibels: -8.551853
+            useRandomPitchRange: 1
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -1.208863
+            _pitchRangeMaxSemitones: 1.486383
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 0}
+          sharedClip: {fileID: 11400000, guid: 61bca9017bd7c41428c5a13c84480df7, type: 2}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: -6.0623446
+            _volumeRangeMinDecibels: -0.91515005
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 8.375999
+            _pitchRangeMinSemitones: -0.88800716
+            _pitchRangeMaxSemitones: 0.84467113
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c3172b1ccc5b4085b4a8e30a1e9edde1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/Custom/CompressorAudioEffectScriptable.cs
+  uploadId: 1032194

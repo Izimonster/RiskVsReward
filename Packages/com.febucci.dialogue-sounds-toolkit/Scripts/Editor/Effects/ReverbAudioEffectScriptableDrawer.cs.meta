@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d42fb9e553724550be250b109a8f0ddb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Effects/ReverbAudioEffectScriptableDrawer.cs
+  uploadId: 1032194

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 15c9b849e2867f845a36987eb022f9df
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Prefabs/AudioSourceEmitter.prefab
+  uploadId: 1032194

@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 3d85e2e797b0aa647a5f831aece563d0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/Built
+    in/LowPassAudioEffectScriptable.cs
+  uploadId: 1032194

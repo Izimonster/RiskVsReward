@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 8685eb10bc764df3ae65d2363ffc9688
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/Built
+    in/EchoAudioEffectScriptable.cs
+  uploadId: 1032194

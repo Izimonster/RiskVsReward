@@ -1,0 +1,19 @@
+{
+    "name": "Febucci.DialogueSoundsTk.Editor",
+    "references": [
+        "Febucci.DialogueSoundsTk.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "defineConstraints": [
+        "FEBUCCI_DIALOGUE_SOUNDS_AUDIO_PRESENT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.modules.audio",
+            "expression": "1.0.0",
+            "define": "FEBUCCI_DIALOGUE_SOUNDS_AUDIO_PRESENT"
+        }
+    ]
+}

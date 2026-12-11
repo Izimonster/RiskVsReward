@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f47f89e5999bd9d4a86e638282204897
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Assets/SoundAssets/VillagerFriendly.asset
+  uploadId: 1032194

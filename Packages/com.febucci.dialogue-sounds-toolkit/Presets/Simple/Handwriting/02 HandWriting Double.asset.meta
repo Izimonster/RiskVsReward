@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7c96bd5192c595f448cfc2eed562586f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Handwriting/02
+    HandWriting Double.asset
+  uploadId: 1032194

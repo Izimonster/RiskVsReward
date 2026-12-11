@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6acdedb83e9e74948b04abcc12f8afaf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Vox/02 Vox
+    Angry.asset
+  uploadId: 1032194

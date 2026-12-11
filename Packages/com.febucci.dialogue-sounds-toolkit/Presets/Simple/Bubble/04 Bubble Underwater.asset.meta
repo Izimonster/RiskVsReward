@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1037251bdbe75c646a28eb3046a9fa81
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Bubble/04
+    Bubble Underwater.asset
+  uploadId: 1032194

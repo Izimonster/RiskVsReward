@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b762c24a3aaf1534484dd8b622a962c1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Clicks/01
+    Clicks Cicada.asset
+  uploadId: 1032194

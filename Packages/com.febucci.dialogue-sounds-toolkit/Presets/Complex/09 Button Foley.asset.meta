@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 655926b0418b422ab0b7f26dc1adde0d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Complex/09 Button
+    Foley.asset
+  uploadId: 1032194

@@ -26,9 +26,15 @@ public class DayNightCycle : MonoBehaviour
 
         UpdateLighting();
 
-        var hour = Mathf.Floor(timeOfDay * 12);
-        var minutes = Mathf.Floor((timeOfDay * 12) % hour * 60);
-        timeOfDayText.text = hour.ToString("00") + ":" + Mathf.Floor(minutes).ToString("00") + (timeOfDay <= 0.5 ? " AM" : " PM");
+        int totalMinutes = Mathf.FloorToInt(timeOfDay * 1440f) % 1440;
+        int hour24 = totalMinutes / 60;
+        int minutes = totalMinutes % 60;
+
+        int hour12 = hour24 % 12;
+        if (hour12 == 0) hour12 = 12;
+
+        string period = hour24 < 12 ? "AM" : "PM";
+        timeOfDayText.text = $"{hour12:00}:{minutes:00} {period}";
     }
 
     void UpdateLighting()

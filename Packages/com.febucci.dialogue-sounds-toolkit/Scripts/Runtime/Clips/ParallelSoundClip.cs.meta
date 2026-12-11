@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 02a6b9c181333b846abdf76dbb8d700a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Clips/ParallelSoundClip.cs
+  uploadId: 1032194

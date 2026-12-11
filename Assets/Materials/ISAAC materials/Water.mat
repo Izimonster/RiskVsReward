@@ -1,0 +1,445 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water
+  m_Shader: {fileID: 4800000, guid: 206e4b0fd7976c742b851eef70622872, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _CAUSTICSMODE_2D
+  - _COLORMODE_COLORS
+  - _FOAM_RIPPLE_ON
+  - _NORMALSMODE_SINGLE
+  - _ZWRITE_ON
+  m_InvalidKeywords:
+  - _DISPLACEMENTMODE_OFF
+  - _OUTLINETYPE_NORMAL
+  - _OVERLAYMODE1_NONE
+  - _OVERLAYMODE_NONE
+  - _REFLECTIONMODE_OFF
+  - _RIMSPLITCOLOR_NOSPLIT
+  - _USEADDITIONALLIGHTSDIFFUSE_ON
+  - _USEDYNAMICOUTLINE_ON
+  - _USEHATCHINGCONSTANTSCALE_ON
+  - _USELIGHTRAMP_STEP
+  - _USEOUTLINE_ON
+  - _USEPURESKETCH_ON
+  - _USESHADOWS_ON
+  - _USESPECULAR_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CausticsTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CausticsTex3D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CubemapTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DiffuseWarpNoise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlowMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HalftoneTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Hatch1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Hatch2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LightRampTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapA:
+        m_Texture: {fileID: 2800000, guid: 08027b69c3315fb428fbd57e2054c143, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapB:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapFar:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PaperTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RefractionColor:
+        m_Texture: {fileID: 2800000, guid: 64ea19d293c8946409ea9f637b122052, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularMaskTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularOffsetNoiseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AdaptiveThicnkess: 0
+    - _AddFoam: 0
+    - _AddPrecomputedVelocity: 0
+    - _AdditionalLightsAmount: 1
+    - _AdditionalLightsFaloff: 1
+    - _AdditionalLightsIntesity: 1
+    - _AdditionalLightsSmoothnessMultiplier: 1
+    - _AlphaClip: 0
+    - _AlphaMask: 0
+    - _AlphaToMask: 0
+    - _BacklightAmount: 0.5
+    - _BacklightHardness: 0
+    - _BacklightIntensity: 1
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _CapsScatterNormals: 0
+    - _CapsScattering: 0
+    - _CapsScatteringIntensity: 1
+    - _CapsScatteringRangeMax: 1
+    - _CapsScatteringRangeMin: 0
+    - _Caustics: 0
+    - _CausticsAngleMask: 0
+    - _CausticsDirectionMask: 0
+    - _CausticsDistortion: 0.1
+    - _CausticsEnd: 1
+    - _CausticsIntensity: 4
+    - _CausticsMode: 0
+    - _CausticsStart: 0
+    - _CausticsTiling3D: 0.5
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _ClustersCount: 0
+    - _ColorMode: 0
+    - _ConvertFromRoughness: 0
+    - _Cull: 2
+    - _CullMode: 2
+    - _Cutoff: 0.5
+    - _Darken: 0
+    - _DepthEnd: 4
+    - _DepthStart: 2
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DiffusePosterizeOffset: 0
+    - _DiffusePosterizePower: 1
+    - _DiffusePosterizeSteps: 3
+    - _DiffuseWarpAffectHalftone: 0
+    - _DiffuseWarpBrightnessOffset: 1.12
+    - _DispMask: 0
+    - _DisplacementMode: 0
+    - _Distortion: 40.3
+    - _DoubleSided: 0
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _DynamicDisplacement: 1
+    - _DynamicEffects: 0
+    - _DynamicFoam: 1
+    - _DynamicNormal: 1
+    - _EdgeFade: 0
+    - _EdgeSize: 1
+    - _EnvironmentReflections: 1
+    - _FlowIntensity: 0.1
+    - _FlowSpeed: 5
+    - _Foam: 0
+    - _FoamCapsIntensity: 1
+    - _FoamCapsRangeMax: 1
+    - _FoamCapsRangeMin: 0
+    - _FoamDistortion: 0.1
+    - _FoamRippleDistance: 1
+    - _FoamRippleSize: 1
+    - _FoamRippleSpeed: 0.1
+    - _FoamRipples: 1
+    - _FoamSize: 1
+    - _FoamWhiteCaps: 0
+    - _GIStrength: 0.2
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _HalftoneEdgeOffset: 0.1
+    - _HalftoneSmoothness: 0.3
+    - _HalftoneThreshold: 0.1
+    - _HalftoneToonAffect: 0
+    - _HaltonePatternSize: 0
+    - _IndirectLightAffectOnHatch: 0
+    - _IndirectLightStrength: 1
+    - _InverseMask: 0
+    - _LightRampOffset: 0
+    - _Lighten: 0
+    - _MainLightIntesity: 1
+    - _MaxScaleDependingOnCamera: 1
+    - _Metallic: 0
+    - _NormalFar: 0
+    - _NormalFarDistance: 200
+    - _NormalMapAIntensity: 0.167
+    - _NormalMapBIntensity: 1
+    - _NormalMapFarIntensity: 1
+    - _NormalMapStrength: 1
+    - _NormalsMode: 0
+    - _OcclusionStrength: 1
+    - _Orthographic: 0
+    - _OutlineDynamicSpeed: 0.0166
+    - _OutlineNoiseIntesity: 1.367
+    - _OutlineNoiseScale: 15
+    - _OutlineTextureStrength: 0
+    - _OutlineType: 0
+    - _OverlayMode: 0
+    - _OverlayMode1: 0
+    - _OverlayRotation: 0
+    - _OverlayUVTilling: 0
+    - _PaperTilling: 1
+    - _Parallax: 0.005
+    - _QueueControl: -1
+    - _QueueOffset: 0
+    - _RampDiffuseTextureLoaded: 1
+    - _ReceiveShadows: 1
+    - _ReflectionDistortion: 0.5
+    - _ReflectionFresnel: 4
+    - _ReflectionFresnelNormal: 0.25
+    - _ReflectionIntensity: 0.352
+    - _ReflectionMode: 0
+    - _ReflectionRoughness: 0.1
+    - _RimExtension: 0
+    - _RimPower: 2
+    - _RimSmoothness: 0
+    - _RimSplitColor: 0
+    - _RimThickness: 1
+    - _Scattering: 0
+    - _ScatteringIntensity: 1
+    - _ScatteringRangeMax: 1
+    - _ScatteringRangeMin: 0
+    - _ShapeSmoothness: 0.2
+    - _SideShineAmount: 0.2717647
+    - _SideShineHardness: 0
+    - _SideShineIntensity: 1
+    - _Smoothness: 0.662
+    - _SmoothnessMultiplier: 1
+    - _SmoothnessTextureChannel: 0
+    - _SpecularBoost: 1
+    - _SpecularFaloff: 0
+    - _SpecularHighlights: 1
+    - _SpecularMaskRotation: 0
+    - _SpecularMaskScale: 1
+    - _SpecularMaskStrength: 0.1856417
+    - _SpecularOffsetNoiseStrength: 0.02
+    - _SpecularPosterizeSteps: 0
+    - _SpecularShadowMask: 0
+    - _SpeedMul: 0
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _StepHalftoneTexture: 0
+    - _StepOffset: 0
+    - _Strength: 0
+    - _Surface: 0
+    - _Thicnkess: 0.0005
+    - _UVAnimationSpeed: 0
+    - _UVAnimationSpeedSpec: 0
+    - _UVAnimationSpeedWarp: 0
+    - _UVScrollSpeed: 0
+    - _UVScrollSpeedSpec: 0
+    - _UVScrollSpeedWarp: 0
+    - _UVSrcrollAngle: 0
+    - _UVSrcrollAngleSpec: 0
+    - _UVSrcrollAngleWarp: 0
+    - _UseAdaptiveScreenUvs: 0
+    - _UseAdaptiveScreenUvsWarp: 0
+    - _UseAdaptiveUvsSpecular: 0
+    - _UseAdditionalLightsDiffuse: 1
+    - _UseBacklight: 0
+    - _UseDiffuseWarp: 0
+    - _UseDiffuseWarpAsOverlay: 0
+    - _UseDynamicOutline: 1
+    - _UseEmission: 0
+    - _UseEnvironmentRefletion: 0
+    - _UseHatchingConstantScale: 1
+    - _UseLightRamp: 0
+    - _UseOutline: 1
+    - _UsePureSketch: 1
+    - _UseRimLight: 0
+    - _UseScreenUvs: 0
+    - _UseScreenUvsSpecular: 0
+    - _UseScreenUvsWarp: 0
+    - _UseSecondThreshold: 0
+    - _UseShadows: 1
+    - _UseSpecular: 1
+    - _UseSpecularMask: 0
+    - _UseVertexColors: 0
+    - _WarpStrength: 0
+    - _WarpTextureRotation: 0
+    - _WarpTextureScale: 1
+    - _WaveAmplitude: 1
+    - _WaveCount: 1
+    - _WaveEffectsBoost: 0
+    - _WaveEndDistance: 1000
+    - _WaveLength: 8
+    - _WaveNormal: 1
+    - _WaveSpeed: 10
+    - _WaveStartDistance: 0
+    - _WaveSteepness: 0.5
+    - _WavesPerCluster: 4
+    - _WorkflowMode: 1
+    - _WorldUV: 0
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.65309906, g: 0.8109435, b: 0.99371064, a: 1}
+    - _CausticsSpeed: {r: 1, g: 1, b: -1, a: -1}
+    - _CausticsSpeed3D: {r: 1, g: 1, b: 1, a: 1}
+    - _CausticsTiling: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.3820755, g: 0.81304985, b: 1, a: 1}
+    - _DepthColor: {r: 0, g: 0.3846572, b: 0.6415094, a: 1}
+    - _DiffuseThresholds: {r: -0.01, g: 0.01, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FlowTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _FoamColor: {r: 0.68293875, g: 0.9716981, b: 0.96889967, a: 1}
+    - _FoamTiling: {r: 1, g: 1, b: 1, a: 1}
+    - _HalftoneColor: {r: 0, g: 0, b: 0, a: 1}
+    - _HatchingColor: {r: 0, g: 0, b: 0, a: 1}
+    - _LightTint: {r: 1, g: 1, b: 1, a: 1}
+    - _MiddleTint: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _NormalMapASpeeds: {r: 2, g: -25, b: -2, a: -10}
+    - _NormalMapATilings: {r: 25, g: 25, b: 25, a: 25}
+    - _NormalMapBSpeeds: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapBTilings: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapFarSpeeds: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapFarTilings: {r: 1, g: 1, b: 0.5, a: 0.5}
+    - _OceanInfos: {r: 0, g: 0, b: 0, a: 0}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 0}
+    - _RefractionKey1: {r: 0, g: 0.31117535, b: 1, a: 0}
+    - _RefractionKey2: {r: 1, g: 1, b: 1, a: 1}
+    - _RefractionKey3: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey4: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey5: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey6: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey7: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey8: {r: -1, g: -1, b: -1, a: -1}
+    - _RimColor: {r: 1, g: 1, b: 1, a: 0}
+    - _RimShadowColor: {r: 0, g: 0.055514283, b: 0.9622641, a: 0}
+    - _RimThresholds: {r: 0.8, g: 0.82, b: 0, a: 0}
+    - _ScatteringColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadowColor: {r: 0, g: 0, b: 0, a: 0}
+    - _ShadowThresholds: {r: 0.1, g: 0.11, b: 0, a: 0}
+    - _ShadowTint: {r: 0, g: 0, b: 0, a: 0}
+    - _SpecColor: {r: 0.6886792, g: 0.6886792, b: 0.6886792, a: 1}
+    - _SpecularColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    - _SpecularThresholds: {r: 0.01, g: 0.02, b: 0, a: 0}
+    - _UnderWaterColor: {r: 0.24999997, g: 0.32999998, b: 0.45, a: 0.25}
+    - _WaveOffsets: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
+    - _WaveParams1: {r: 10, g: 0.5, b: 10, a: 0}
+    - _WaveParams2: {r: 8, g: 0.5, b: 10, a: 0}
+    - _WaveParams3: {r: 6, g: 0.5, b: 10, a: 0}
+    - _WaveParams4: {r: 3, g: 0.5, b: 10, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &326693759387521128
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

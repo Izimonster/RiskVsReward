@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c0d85c32dad7ab54690e682c3e5ffe7d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Keyboards/01
+    Keyboard 90s.asset
+  uploadId: 1032194

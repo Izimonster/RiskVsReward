@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3bd75cd27d76b41449829cd5ff4ae54c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Assets/TilePalettes/MainPalette.prefab
+  uploadId: 1032194

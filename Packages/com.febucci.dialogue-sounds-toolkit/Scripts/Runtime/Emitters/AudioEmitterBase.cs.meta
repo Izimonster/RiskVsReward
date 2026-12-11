@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9a96b5d5e00bb8041968ba3ea6900f09
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Emitters/AudioEmitterBase.cs
+  uploadId: 1032194

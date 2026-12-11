@@ -32,22 +32,6 @@ public class Collectible : MonoBehaviour
 
     public void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Basket"))
-        {
-            Debug.Log("Collected!");
-
-            if (!collected)
-            {
-                var basket = other.gameObject.GetComponentInParent<BasketScript>();
-                if (basket != null)
-                {
-                    this.transform.position = basket.basketPos.position;
-                    this.transform.parent = basket.transform;
-                    collected = true;
-                }
-            }
-        }
-
         if (other.gameObject.CompareTag("Goal"))
         {
             TurnIn();
@@ -56,10 +40,13 @@ public class Collectible : MonoBehaviour
 
     public void OnTriggerExit(Collider other)
     {
-        onCooldown = true;
-        currentCooldown = cooldown;
-        collected = false;
-        transform.parent = null;
+        if (other.gameObject.CompareTag("Basket"))
+        {
+            onCooldown = true;
+            currentCooldown = cooldown;
+            collected = false;
+            transform.parent = null;
+        }
     }
 
     public void TurnIn()

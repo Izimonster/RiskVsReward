@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 392882cabfd9544488784c0aefda4c48
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Clicks/03
+    Clicks Cricket.asset
+  uploadId: 1032194

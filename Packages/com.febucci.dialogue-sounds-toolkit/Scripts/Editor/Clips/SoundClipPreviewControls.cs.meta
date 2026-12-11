@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 269b18e18ee74b5ebb633dd02974ec9b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Clips/SoundClipPreviewControls.cs
+  uploadId: 1032194

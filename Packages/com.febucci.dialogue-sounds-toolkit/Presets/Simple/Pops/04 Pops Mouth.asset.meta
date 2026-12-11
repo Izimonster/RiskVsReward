@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 050b86555d29b244daedd956107aa3e0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Pops/04
+    Pops Mouth.asset
+  uploadId: 1032194

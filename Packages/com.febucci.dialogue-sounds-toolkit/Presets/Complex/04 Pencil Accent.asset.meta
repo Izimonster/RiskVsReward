@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b5a5f667591a42e989d94498b46fd448
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Complex/04 Pencil
+    Accent.asset
+  uploadId: 1032194

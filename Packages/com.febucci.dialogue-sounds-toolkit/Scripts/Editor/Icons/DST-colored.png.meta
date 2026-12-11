@@ -1,0 +1,774 @@
+fileFormatVersion: 2
+guid: b38de75e5c7ecee428a7136063a6a01a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1276586994986125055
+    second: DST-colored_0
+  - first:
+      213: 5103297812824904984
+    second: DST-colored_1
+  - first:
+      213: -7450096007245962153
+    second: DST-colored_2
+  - first:
+      213: 3148631380778476077
+    second: DST-colored_3
+  - first:
+      213: -1592327036448030949
+    second: DST-colored_4
+  - first:
+      213: 5088889212949206184
+    second: DST-colored_5
+  - first:
+      213: 2884220797389398950
+    second: DST-colored_6
+  - first:
+      213: 4056351017149529078
+    second: DST-colored_7
+  - first:
+      213: -4594604104701808248
+    second: DST-colored_8
+  - first:
+      213: 3615307676048715951
+    second: DST-colored_9
+  - first:
+      213: -1099099237971051905
+    second: DST-colored_10
+  - first:
+      213: -3969094616913723499
+    second: DST-colored_11
+  - first:
+      213: -4024980097980910695
+    second: DST-colored_12
+  - first:
+      213: -1422795557060438547
+    second: DST-colored_13
+  - first:
+      213: 888219475805333388
+    second: DST-colored_14
+  - first:
+      213: -886627237026280075
+    second: DST-colored_15
+  - first:
+      213: 7477470752468616152
+    second: DST-colored_16
+  - first:
+      213: 924928257871025891
+    second: DST-colored_17
+  - first:
+      213: -1195853928830489983
+    second: DST-colored_18
+  - first:
+      213: 6872807546105210957
+    second: DST-colored_19
+  - first:
+      213: -3637594692066000789
+    second: DST-colored_20
+  - first:
+      213: -3219806406009553545
+    second: DST-colored_21
+  - first:
+      213: 8662259327247586760
+    second: DST-colored_22
+  - first:
+      213: 1726098859262321983
+    second: DST-colored_23
+  - first:
+      213: -8582929786020599092
+    second: DST-colored_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DST-colored_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 485
+        height: 937
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109f7f644e6a84ee0800000000000000
+      internalID: -1276586994986125055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_1
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 731
+        width: 199
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815d474825e82d640800000000000000
+      internalID: 5103297812824904984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_2
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 908
+        width: 69
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7546c895721fb9890800000000000000
+      internalID: -7450096007245962153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_3
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 731
+        width: 63
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22e2f30f8f22bb20800000000000000
+      internalID: 3148631380778476077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_4
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 645
+        width: 149
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fb3423ffae6e9e0800000000000000
+      internalID: -1592327036448030949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_5
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 731
+        width: 63
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4972fe6cd5f9640800000000000000
+      internalID: 5088889212949206184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 725
+        width: 168
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a36032b88fc60820800000000000000
+      internalID: 2884220797389398950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 725
+        width: 173
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbfd7532cd0b4830800000000000000
+      internalID: 4056351017149529078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_8
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 656
+        width: 171
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88172b7f8efac30c0800000000000000
+      internalID: -4594604104701808248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_9
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 726
+        width: 161
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa070a83d272c2230800000000000000
+      internalID: 3615307676048715951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_10
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 725
+        width: 175
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a35dbf0173fb0f0800000000000000
+      internalID: -1099099237971051905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_11
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 460
+        width: 203
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f31fe9971fae8c0800000000000000
+      internalID: -3969094616913723499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_12
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 460
+        width: 174
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993b4d71de56428c0800000000000000
+      internalID: -4024980097980910695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_13
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 462
+        width: 161
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de59869aaf6314ce0800000000000000
+      internalID: -1422795557060438547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_14
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 467
+        width: 161
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87e5f148e6935c00800000000000000
+      internalID: 888219475805333388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_15
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 461
+        width: 173
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dccd8b93112b3f0800000000000000
+      internalID: -886627237026280075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_16
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 461
+        width: 171
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3c343380055c760800000000000000
+      internalID: 7477470752468616152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_17
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 202
+        width: 191
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e69f1d995106dc00800000000000000
+      internalID: 924928257871025891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_18
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 202
+        width: 62
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18aadc80039776fe0800000000000000
+      internalID: -1195853928830489983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_19
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 202
+        width: 188
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48a93bac0e116f50800000000000000
+      internalID: 6872807546105210957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_20
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 380
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b604f8e76eaa48dc0800000000000000
+      internalID: -3637594692066000789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_21
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 198
+        width: 125
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77df54c0223f053d0800000000000000
+      internalID: -3219806406009553545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_22
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 196
+        width: 174
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c518e8a6f6863870800000000000000
+      internalID: 8662259327247586760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 196
+        width: 173
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35a98964c554f710800000000000000
+      internalID: 1726098859262321983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DST-colored_24
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 202
+        width: 63
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca6f1c75de43e880800000000000000
+      internalID: -8582929786020599092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DST-colored_0: -1276586994986125055
+      DST-colored_1: 5103297812824904984
+      DST-colored_10: -1099099237971051905
+      DST-colored_11: -3969094616913723499
+      DST-colored_12: -4024980097980910695
+      DST-colored_13: -1422795557060438547
+      DST-colored_14: 888219475805333388
+      DST-colored_15: -886627237026280075
+      DST-colored_16: 7477470752468616152
+      DST-colored_17: 924928257871025891
+      DST-colored_18: -1195853928830489983
+      DST-colored_19: 6872807546105210957
+      DST-colored_2: -7450096007245962153
+      DST-colored_20: -3637594692066000789
+      DST-colored_21: -3219806406009553545
+      DST-colored_22: 8662259327247586760
+      DST-colored_23: 1726098859262321983
+      DST-colored_24: -8582929786020599092
+      DST-colored_3: 3148631380778476077
+      DST-colored_4: -1592327036448030949
+      DST-colored_5: 5088889212949206184
+      DST-colored_6: 2884220797389398950
+      DST-colored_7: 4056351017149529078
+      DST-colored_8: -4594604104701808248
+      DST-colored_9: 3615307676048715951
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Icons/DST-colored.png
+  uploadId: 1032194
