@@ -5,7 +5,7 @@ public class DayNightCycle : MonoBehaviour
 {
     public float dayDurationInSeconds = 120f;
     [Range(0f, 1f)]
-    public float timeOfDay = 0.25f; // 0.25 = 6:00 AM
+    public static float timeOfDay = 0.25f; // 0.25 = 6:00 AM
 
     public Light sunLight;
     public Gradient sunColorGradient;

@@ -7,7 +7,7 @@ public class Collectible : MonoBehaviour
     public SpawnManager spawnManager;
     public GameManager gameManager;
 
-    private bool collected = false;
+    private bool turnedIn = false;
 
     public float cooldown = 1f;
     private bool onCooldown = false;
@@ -34,6 +34,9 @@ public class Collectible : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Goal"))
         {
+            if (turnedIn)
+                return;
+            turnedIn = true;
             TurnIn();
         }
     }
@@ -44,7 +47,6 @@ public class Collectible : MonoBehaviour
         {
             onCooldown = true;
             currentCooldown = cooldown;
-            collected = false;
             transform.parent = null;
         }
     }

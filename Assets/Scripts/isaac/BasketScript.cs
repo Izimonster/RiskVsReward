@@ -22,6 +22,7 @@ public class BasketScript : MonoBehaviour
     private InputSystem_Actions playerInput;
     private Camera mainCam;
     private Rigidbody playerRb;
+    private Rigidbody basketRb;
     private Vector3 relativeToPlayerPos;
 
     private readonly List<Rigidbody> attachedItems = new();
@@ -46,11 +47,12 @@ public class BasketScript : MonoBehaviour
 
         if (playerPos == null)
         {
-            var controller = GetComponentInParent<PlayerController>() ?? FindFirstObjectByType<PlayerController>();
+            var controller = FindFirstObjectByType<PlayerController>();
             if (controller != null) playerPos = controller.transform;
         }
-
+        
         playerRb = playerPos != null ? playerPos.GetComponent<Rigidbody>() : GetComponentInParent<Rigidbody>();
+        basketRb = GetComponent<Rigidbody>();
 
         if (playerPos != null && !transform.IsChildOf(playerPos))
             transform.SetParent(playerPos, true);
@@ -111,8 +113,6 @@ public class BasketScript : MonoBehaviour
             (playerPos.position + relativeToPlayerPos) - currentPos,
             basketMoveSpeed * Time.fixedDeltaTime);
 
-        if (desiredDelta.sqrMagnitude <= 1e-8f) return;
-
         Vector3 allowedDelta = SweepAndSlide(desiredDelta);
         Vector3 candidatePos = currentPos + allowedDelta;
 
@@ -129,7 +129,8 @@ public class BasketScript : MonoBehaviour
         if (allowedDelta.sqrMagnitude <= 1e-8f) return;
         if (!IsOverlappingAnyObstacle(Vector3.zero) && IsOverlappingAnyObstacle(allowedDelta)) return;
 
-        transform.localPosition = playerPos.InverseTransformPoint(candidatePos);
+        //transform.localPosition = playerPos.InverseTransformPoint(candidatePos);
+        basketRb.MovePosition(candidatePos);
         Physics.SyncTransforms();
     }
 
@@ -357,11 +358,26 @@ public class BasketScript : MonoBehaviour
 
     public void HandleTriggerEnter(Collider other)
     {
-        if (playerRb == null || basketPos == null) return;
-        if (!other.CompareTag("Treasure") || !IsOverlappingBasketTrigger(other)) return;
+
+        // this is for collection!!! COLLECTIOn of the collectables
+
+        if (playerRb == null || basketPos == null)
+        {
+            Debug.Log("Stuff is assigned incorrectly");
+            return;
+        }
+        if (!other.CompareTag("Treasure") || !IsOverlappingBasketTrigger(other))
+        {
+            Debug.Log("Other thing does not matter");
+            return;
+        }
 
         Rigidbody itemRb = other.attachedRigidbody;
-        if (itemRb == null || itemRb == playerRb || itemRb.isKinematic || attachedItems.Contains(itemRb)) return;
+        if (itemRb == null || itemRb == playerRb || attachedItems.Contains(itemRb))
+        {
+            Debug.Log("Item lacks a rigidbody or is already contained");
+            return;
+        }
 
         if (spillCooldowns.TryGetValue(itemRb, out float readyTime))
         {
@@ -372,8 +388,7 @@ public class BasketScript : MonoBehaviour
         Vector2 randCircle = Random.insideUnitCircle * 0.25f;
         itemRb.linearVelocity = Vector3.zero;
         itemRb.angularVelocity = Vector3.zero;
-        itemRb.isKinematic = true;
-        itemRb.transform.SetParent(basketPos, true);
+        itemRb.transform.SetParent(transform, true);
         itemRb.transform.position = basketPos.position + new Vector3(randCircle.x, 0.1f, randCircle.y);
         Physics.SyncTransforms();
 

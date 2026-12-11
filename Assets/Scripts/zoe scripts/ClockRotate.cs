@@ -13,7 +13,6 @@ public class ClockRotate : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        float rotation = rotationSpeed * Time.deltaTime;
-        transform.Rotate(0f, 0f, rotation);
+        transform.rotation = Quaternion.Euler(new Vector3(0f, 0f, (DayNightCycle.timeOfDay * 360) - 180));
     }
 }

@@ -1,13 +1,18 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class MotherScript : MonoBehaviour
 {
     private Animator animator;
+    private DialogueDriver dialogueDriver;
+    public int dialogueCooldown = 500;
+    private int currentCD = 0;
 
     void Start()
     {
         animator = GetComponent<Animator>();
+        dialogueDriver = GetComponentInChildren<DialogueDriver>();
 
         foreach (Collider col in GetComponentsInChildren<Collider>(true))
         {
@@ -19,6 +24,16 @@ public class MotherScript : MonoBehaviour
             }
             relay.mother = this;
         }
+    }
+
+    private void Update()
+    {
+        if (UnityEngine.Random.value < .01f && currentCD > dialogueCooldown)
+        {
+            dialogueDriver.ShowDialogue("FEED ME");
+            currentCD = 0;
+        }
+        currentCD++;
     }
 
     private void OnTriggerEnter(Collider other)

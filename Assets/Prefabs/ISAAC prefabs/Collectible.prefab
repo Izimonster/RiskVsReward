@@ -116,7 +116,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3158789505484325969}
   serializedVersion: 5
-  m_Mass: 0.1
+  m_Mass: 15
   m_LinearDamping: 3
   m_AngularDamping: 1
   m_CenterOfMass: {x: 0, y: 0, z: 0}

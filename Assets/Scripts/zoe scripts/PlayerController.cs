@@ -45,6 +45,8 @@ public class PlayerController : MonoBehaviour
     public float rotationEasingSpeed = 0.2f;
     private float currentEasingDistance;
 
+    public DialogueDriver dialogueDriver;
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -61,6 +63,7 @@ public class PlayerController : MonoBehaviour
         }
 
         playerAudio = GetComponent<AudioSource>();
+        dialogueDriver.ShowDialogue("MOTHER is hungry. I should bring her FOOD.", 2f);
     }
 
     void Update()
@@ -136,6 +139,7 @@ public class PlayerController : MonoBehaviour
         }
         transform.position = startingPos;
         ResetLegsToRest();
+        dialogueDriver.ShowDialogue("ouch. i should avoid those guys", 2f);
     }
 
     private void ResetLegsToRest()
