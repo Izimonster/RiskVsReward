@@ -1,10 +1,22 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Random = UnityEngine.Random;
 
 public class SpawnManager : MonoBehaviour
 {
     public GameObject objectPrefab;
     public Transform[] spawnPoints;
+
+    public int startingAmount = 20;
+
+    private void Awake()
+    {
+        for (int i = 0; i < startingAmount; i++)
+        {
+            SpawnObject();
+        }
+    }
 
     void Update()
     {

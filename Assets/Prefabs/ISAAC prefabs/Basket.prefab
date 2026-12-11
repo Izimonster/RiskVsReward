@@ -961,6 +961,13 @@ MonoBehaviour:
   maxOffsetFromPlayer: 2
   offsetFromGround: 0.5
   offsetFromGroundHeldDown: 0
+  basketMoveSpeed: 15
+  skinWidth: 0.02
+  maxSlideIterations: 3
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  showSweepGizmo: 1
   itemBreakForce: 25
   itemBreakTorque: 25
   recaptureCooldown: 0.75

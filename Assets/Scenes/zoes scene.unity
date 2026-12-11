@@ -697,19 +697,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketScript
   playerPos: {fileID: 0}
-  clampLowerBounds: {x: -60, y: -9999, z: -60}
-  clampUpperBounds: {x: 60, y: 9999, z: 60}
   basketPos: {fileID: 1201806122}
   rb: {fileID: 0}
   flingForce: 1
-  followStiffness: 45
-  damping: 10
-  maxSpeed: 18
   maxOffsetFromPlayer: 2
   offsetFromGround: 1
   offsetFromGroundHeldDown: 0
-  swingTiltAmount: 8
-  tiltSpeed: 8
+  basketMoveSpeed: 15
+  skinWidth: 0.02
+  maxSlideIterations: 3
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  itemBreakForce: 25
+  itemBreakTorque: 25
+  recaptureCooldown: 0.75
 --- !u!54 &34563663
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -9323,8 +9325,11 @@ MonoBehaviour:
     m_Bits: 4294967295
   raycastOriginHeight: 0.6
   raycastDistance: 1.5
+  strideLeadMultiplier: 0.5
   gameManager: {fileID: 1374795755}
   moveSpeed: 7
+  acceleration: 40
+  maxDepenetrationVelocity: 1.5
   movementSound: {fileID: 8300000, guid: ca1de50dc77dd5d42b42ca6f9d5e2310, type: 3}
   rotationEasingSpeed: 1
 --- !u!54 &1131496986

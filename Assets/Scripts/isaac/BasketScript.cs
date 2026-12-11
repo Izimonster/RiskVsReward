@@ -15,6 +15,7 @@ public class BasketScript : MonoBehaviour
     public Transform playerPos;
     public Transform basketPos;
     public Rigidbody rb;
+    public GameUIController gameUI;
 
     public float flingForce = 4f;
 
@@ -26,6 +27,7 @@ public class BasketScript : MonoBehaviour
     [SerializeField] private float skinWidth = 0.02f;
     [SerializeField] private int maxSlideIterations = 3;
     [SerializeField] private LayerMask obstacleLayers = ~0;
+    [SerializeField] private bool showSweepGizmo = true;
 
     private Camera mainCam;
     private Vector3 relativeToPlayerPos;
@@ -39,10 +41,20 @@ public class BasketScript : MonoBehaviour
     private readonly Dictionary<Rigidbody, AttachedItem> attachedItems = new();
     private readonly Dictionary<Rigidbody, float> spillCooldowns = new();
     private readonly List<Rigidbody> cleanupBuffer = new();
-    private readonly List<BoxCollider> solidColliders = new();
+    private readonly List<Collider> triggerColliders = new();
     private readonly RaycastHit[] hitBuffer = new RaycastHit[32];
+    private readonly RaycastHit[] backoffHitBuffer = new RaycastHit[16];
+    private readonly Collider[] overlapBuffer = new Collider[32];
 
     private Rigidbody playerRb;
+
+    private Vector3 solidLocalCenter = new Vector3(0f, 0.45f, -0.05f);
+    private float solidLocalRadius = 1.0f;
+    private float solidLocalHalfHeight = 0.4f;
+
+    private static readonly float[] PrismAngles = { 0f, 45f, 90f, 135f };
+    private const float Cos225 = 0.9238795f;
+    private const float Sin225 = 0.3826834f;
 
     private void Awake()
     {
@@ -73,37 +85,85 @@ public class BasketScript : MonoBehaviour
 
         rb = playerRb;
 
+        if (gameUI == null)
+        {
+            gameUI = FindFirstObjectByType<GameUIController>();
+        }
+
         CacheCollidersAndRelays();
+        SyncBasketUI();
 
         relativeToPlayerPos = Vector3.up * offsetFromGround;
         if (playerPos != null)
         {
             transform.localPosition = playerPos.InverseTransformDirection(relativeToPlayerPos);
+            Physics.SyncTransforms();
         }
     }
 
     private void CacheCollidersAndRelays()
     {
-        solidColliders.Clear();
+        triggerColliders.Clear();
+
+        bool hasBounds = false;
+        Vector3 minLocal = Vector3.zero;
+        Vector3 maxLocal = Vector3.zero;
+
         Collider[] allColliders = GetComponentsInChildren<Collider>(true);
         foreach (Collider col in allColliders)
         {
             if (col.isTrigger)
             {
-                if (col.gameObject != gameObject)
+                triggerColliders.Add(col);
+                continue;
+            }
+
+            if (!col.enabled || !col.gameObject.activeInHierarchy) continue;
+
+            Bounds wb = col.bounds;
+            Vector3 c = wb.center;
+            Vector3 e = wb.extents;
+            for (int sx = -1; sx <= 1; sx += 2)
+            {
+                for (int sy = -1; sy <= 1; sy += 2)
                 {
-                    BasketTriggerRelay relay = col.GetComponent<BasketTriggerRelay>();
-                    if (relay == null)
+                    for (int sz = -1; sz <= 1; sz += 2)
                     {
-                        relay = col.gameObject.AddComponent<BasketTriggerRelay>();
+                        Vector3 cornerWorld = new Vector3(c.x + sx * e.x, c.y + sy * e.y, c.z + sz * e.z);
+                        Vector3 cornerLocal = transform.InverseTransformPoint(cornerWorld);
+                        if (!hasBounds)
+                        {
+                            minLocal = cornerLocal;
+                            maxLocal = cornerLocal;
+                            hasBounds = true;
+                        }
+                        else
+                        {
+                            minLocal = Vector3.Min(minLocal, cornerLocal);
+                            maxLocal = Vector3.Max(maxLocal, cornerLocal);
+                        }
                     }
-                    relay.basket = this;
                 }
             }
-            else if (col is BoxCollider boxCol)
+        }
+
+        if (hasBounds)
+        {
+            minLocal.y = Mathf.Max(minLocal.y, 0.0f);
+            solidLocalCenter = (minLocal + maxLocal) * 0.5f;
+            Vector3 localSize = maxLocal - minLocal;
+            solidLocalRadius = Mathf.Max(localSize.x, localSize.z) * 0.5f;
+            solidLocalHalfHeight = Mathf.Max(localSize.y * 0.5f, 0.15f);
+        }
+
+        if (playerRb != null && playerRb.gameObject != gameObject)
+        {
+            BasketTriggerRelay relay = playerRb.GetComponent<BasketTriggerRelay>();
+            if (relay == null)
             {
-                solidColliders.Add(boxCol);
+                relay = playerRb.gameObject.AddComponent<BasketTriggerRelay>();
             }
+            relay.basket = this;
         }
     }
 
@@ -172,7 +232,6 @@ public class BasketScript : MonoBehaviour
 
         Vector3 allowedDelta = SweepAndSlide(desiredDelta);
 
-        // locks the basket in the player's range
         Vector3 candidateWorldPos = currentWorldPos + allowedDelta;
         Vector3 horizontalFromPlayer = candidateWorldPos - playerPos.position;
         horizontalFromPlayer.y = 0f;
@@ -189,8 +248,30 @@ public class BasketScript : MonoBehaviour
 
         if (allowedDelta.sqrMagnitude <= 1e-8f) return;
 
+        if (!IsOverlappingAnyObstacle(Vector3.zero) && IsOverlappingAnyObstacle(allowedDelta))
+        {
+            return;
+        }
+
         transform.localPosition = playerPos.InverseTransformPoint(candidateWorldPos);
+        Physics.SyncTransforms();
         SyncAttachedItems(allowedDelta);
+    }
+
+    private int GetEffectiveObstacleMask()
+    {
+        int rawMask = obstacleLayers.value == 0 ? ~0 : obstacleLayers.value;
+        return rawMask & ~(1 << gameObject.layer);
+    }
+
+    private void GetWorldPrismParams(Vector3 worldOffset, out Vector3 worldCenter, out Vector3 slabHalfExtents)
+    {
+        worldCenter = transform.TransformPoint(solidLocalCenter) + worldOffset;
+        Vector3 lossy = transform.lossyScale;
+        float horizScale = Mathf.Max(Mathf.Abs(lossy.x), Mathf.Abs(lossy.z));
+        float worldRadius = solidLocalRadius * horizScale;
+        float worldHalfHeight = solidLocalHalfHeight * Mathf.Abs(lossy.y);
+        slabHalfExtents = new Vector3(worldRadius * Cos225, worldHalfHeight, worldRadius * Sin225);
     }
 
     private Vector3 SweepAndSlide(Vector3 desiredDelta)
@@ -242,7 +323,6 @@ public class BasketScript : MonoBehaviour
             }
             else if (Vector3.Dot(remaining, firstNormal) < 0f)
             {
-                // edge case hopefully we stop breaking
                 break;
             }
         }
@@ -261,25 +341,21 @@ public class BasketScript : MonoBehaviour
         closestNormal = Vector3.zero;
         bool foundHit = false;
 
-        for (int i = 0; i < solidColliders.Count; i++)
-        {
-            BoxCollider col = solidColliders[i];
-            if (col == null || !col.enabled || !col.gameObject.activeInHierarchy) continue;
+        int mask = GetEffectiveObstacleMask();
+        GetWorldPrismParams(currentOffset, out Vector3 worldCenter, out Vector3 halfExtents);
 
-            Transform colTransform = col.transform;
-            Vector3 worldCenter = colTransform.TransformPoint(col.center) + currentOffset;
-            Vector3 worldPos = colTransform.position + currentOffset;
-            Vector3 halfExtents = GetWorldHalfExtents(col);
-            Quaternion rotation = colTransform.rotation;
+        for (int s = 0; s < PrismAngles.Length; s++)
+        {
+            Quaternion rot = Quaternion.Euler(0f, transform.eulerAngles.y + PrismAngles[s], 0f);
 
             int hitCount = Physics.BoxCastNonAlloc(
                 worldCenter,
                 halfExtents,
                 dir,
                 hitBuffer,
-                rotation,
+                rot,
                 maxDist + skinWidth,
-                obstacleLayers,
+                mask,
                 QueryTriggerInteraction.Ignore);
 
             for (int h = 0; h < hitCount; h++)
@@ -290,35 +366,19 @@ public class BasketScript : MonoBehaviour
 
                 if (hit.distance <= 0f)
                 {
-                    // Already overlapping or touching: use ComputePenetration to get the true separation normal
-                    bool overlapping = Physics.ComputePenetration(
-                        col,
-                        worldPos,
-                        rotation,
-                        hitCol,
-                        hitCol.transform.position,
-                        hitCol.transform.rotation,
-                        out Vector3 depenDir,
-                        out float depenDist);
-
-                    if (overlapping && depenDist > 0f)
+                    Vector3 testPos = worldCenter + dir * Mathf.Min(0.05f, maxDist);
+                    if (!BoxOverlapsSpecificCollider(testPos, halfExtents, rot, mask, hitCol))
                     {
-                        // Allow pulling away from or sliding parallel to an obstacle we are touching
-                        if (Vector3.Dot(dir, depenDir) >= -0.001f) continue;
-
-                        closestDist = 0f;
-                        closestNormal = depenDir;
-                        return true;
+                        continue;
                     }
 
-                    if (hit.normal.sqrMagnitude > 0.0001f && Vector3.Dot(dir, hit.normal) < -0.001f)
-                    {
-                        closestDist = 0f;
-                        closestNormal = hit.normal;
-                        return true;
-                    }
+                    // Moving into or along an already-touched obstacle: recover its true outward surface normal
+                    Vector3 normal = EstimateContactNormal(worldCenter, halfExtents, rot, dir, mask, hitCol);
+                    if (Vector3.Dot(dir, normal) >= -0.001f) continue;
 
-                    continue;
+                    closestDist = 0f;
+                    closestNormal = normal;
+                    return true;
                 }
 
                 if (Vector3.Dot(dir, hit.normal) >= 0f) continue;
@@ -335,6 +395,79 @@ public class BasketScript : MonoBehaviour
         return foundHit;
     }
 
+    private Vector3 EstimateContactNormal(
+        Vector3 worldCenter,
+        Vector3 halfExtents,
+        Quaternion rot,
+        Vector3 dir,
+        int mask,
+        Collider targetCol)
+    {
+        const float backoff = 0.25f;
+        int count = Physics.BoxCastNonAlloc(
+            worldCenter - dir * backoff,
+            halfExtents,
+            dir,
+            backoffHitBuffer,
+            rot,
+            backoff + skinWidth,
+            mask,
+            QueryTriggerInteraction.Ignore);
+
+        for (int i = 0; i < count; i++)
+        {
+            if (backoffHitBuffer[i].collider == targetCol && backoffHitBuffer[i].distance > 0f && backoffHitBuffer[i].normal.sqrMagnitude > 0.0001f)
+            {
+                return backoffHitBuffer[i].normal;
+            }
+        }
+
+        // Fallback: vector pointing away from obstacle's closest point on bounds
+        Vector3 away = worldCenter - targetCol.ClosestPointOnBounds(worldCenter);
+        away.y = 0f;
+        if (away.sqrMagnitude > 0.0001f)
+        {
+            return away.normalized;
+        }
+
+        return -dir;
+    }
+
+    private bool BoxOverlapsSpecificCollider(
+        Vector3 center,
+        Vector3 halfExtents,
+        Quaternion rot,
+        int mask,
+        Collider targetCol)
+    {
+        int count = Physics.OverlapBoxNonAlloc(center, halfExtents, overlapBuffer, rot, mask, QueryTriggerInteraction.Ignore);
+        for (int i = 0; i < count; i++)
+        {
+            if (overlapBuffer[i] == targetCol) return true;
+        }
+        return false;
+    }
+
+    private bool IsOverlappingAnyObstacle(Vector3 worldOffset)
+    {
+        int mask = GetEffectiveObstacleMask();
+        GetWorldPrismParams(worldOffset, out Vector3 worldCenter, out Vector3 halfExtents);
+        // Slightly inset so resting flush against skinWidth doesn't falsely reject valid slides
+        Vector3 insetExtents = Vector3.Max(halfExtents - Vector3.one * (skinWidth * 0.5f), Vector3.one * 0.01f);
+
+        for (int s = 0; s < PrismAngles.Length; s++)
+        {
+            Quaternion rot = Quaternion.Euler(0f, transform.eulerAngles.y + PrismAngles[s], 0f);
+            int count = Physics.OverlapBoxNonAlloc(worldCenter, insetExtents, overlapBuffer, rot, mask, QueryTriggerInteraction.Ignore);
+            for (int i = 0; i < count; i++)
+            {
+                if (!IsIgnoredObstacle(overlapBuffer[i])) return true;
+            }
+        }
+
+        return false;
+    }
+
     private bool IsIgnoredObstacle(Collider col)
     {
         if (col == null) return true;
@@ -343,17 +476,9 @@ public class BasketScript : MonoBehaviour
         if (playerRb != null && col.attachedRigidbody == playerRb) return true;
         if (col.CompareTag("Treasure")) return true;
         if (col.attachedRigidbody != null && attachedItems.ContainsKey(col.attachedRigidbody)) return true;
+        // Respect Unity 6 per-collider Exclude Layers (e.g. MOTHER excluding Layer 6 Basket)
+        if ((col.excludeLayers.value & (1 << gameObject.layer)) != 0) return true;
         return false;
-    }
-
-    private static Vector3 GetWorldHalfExtents(BoxCollider col)
-    {
-        Vector3 lossy = col.transform.lossyScale;
-        Vector3 size = col.size;
-        return new Vector3(
-            Mathf.Abs(size.x * lossy.x) * 0.5f,
-            Mathf.Abs(size.y * lossy.y) * 0.5f,
-            Mathf.Abs(size.z * lossy.z) * 0.5f);
     }
 
     private void PruneDetachedItems()
@@ -377,6 +502,26 @@ public class BasketScript : MonoBehaviour
             {
                 spillCooldowns[detachedRb] = Time.time + recaptureCooldown;
             }
+        }
+
+        if (cleanupBuffer.Count > 0)
+        {
+            SyncBasketUI();
+        }
+    }
+
+    private void SyncBasketUI()
+    {
+        if (gameUI == null)
+        {
+            gameUI = FindFirstObjectByType<GameUIController>();
+        }
+        if (gameUI != null)
+        {
+            int count = attachedItems.Count;
+            if (gameUI.collectible1 != null) gameUI.collectible1.enabled = count >= 1;
+            if (gameUI.collectible2 != null) gameUI.collectible2.enabled = count >= 2;
+            if (gameUI.collectible3 != null) gameUI.collectible3.enabled = count >= 3;
         }
     }
 
@@ -406,7 +551,9 @@ public class BasketScript : MonoBehaviour
     {
         if (playerRb == null || basketPos == null) return;
         if (!other.CompareTag("Treasure")) return;
+        if (!IsOverlappingBasketTrigger(other)) return;
 
+        FindFirstObjectByType<GameUIController>().UpdateCollectible(true);
         Rigidbody itemRb = other.attachedRigidbody;
         if (itemRb == null || itemRb == playerRb || itemRb.isKinematic) return;
         if (attachedItems.ContainsKey(itemRb)) return;
@@ -442,5 +589,20 @@ public class BasketScript : MonoBehaviour
             Joint = itemJoint,
             BasketLocalSlot = basketLocalSlot
         };
+        SyncBasketUI();
+    }
+
+    private bool IsOverlappingBasketTrigger(Collider other)
+    {
+        if (triggerColliders.Count == 0) return true;
+
+        Bounds otherBounds = other.bounds;
+        for (int i = 0; i < triggerColliders.Count; i++)
+        {
+            Collider triggerCol = triggerColliders[i];
+            if (triggerCol == null || !triggerCol.enabled || !triggerCol.gameObject.activeInHierarchy) continue;
+            if (triggerCol.bounds.Intersects(otherBounds)) return true;
+        }
+        return false;
     }
 }

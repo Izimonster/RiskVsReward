@@ -46,6 +46,7 @@ public class Collectible : MonoBehaviour
             currentCooldown = cooldown;
             collected = false;
             transform.parent = null;
+            FindFirstObjectByType<GameUIController>().UpdateCollectible(false);
         }
     }
 
@@ -54,5 +55,6 @@ public class Collectible : MonoBehaviour
         GetComponent<Rigidbody>().AddForce(new Vector3(0, 100, 0));
         Destroy(this.gameObject, 1f);
         gameManager.AddScore();
+        spawnManager.SpawnObject();
     }
 }
