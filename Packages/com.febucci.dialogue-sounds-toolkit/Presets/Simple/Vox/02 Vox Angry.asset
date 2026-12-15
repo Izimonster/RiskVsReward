@@ -28,7 +28,7 @@ MonoBehaviour:
             _volumeRangeMinDecibels: -0.9151498
             _volumeRangeMaxDecibels: 0
             useRandomPitchRange: 0
-            pitchSemitones: 0
+            pitchSemitones: -10.128
             _pitchRangeMinSemitones: -0.888007
             _pitchRangeMaxSemitones: 0.8446719
             skipIfRunning: 0

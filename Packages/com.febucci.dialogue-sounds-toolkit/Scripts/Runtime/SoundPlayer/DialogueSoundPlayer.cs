@@ -203,7 +203,7 @@ namespace Febucci.DialogueSounds.Players
         AudioEmitterBase AddNewEmitter()
         {
             // spawn new emitter gameobject from prefab
-            var obj = Instantiate(emitterPrefab);
+            var obj = Instantiate(emitterPrefab, transform.position, Quaternion.identity, transform);
             obj.hideFlags = HideFlags.HideAndDontSave;
 
             var emitter = obj.GetComponent<AudioEmitterBase>();

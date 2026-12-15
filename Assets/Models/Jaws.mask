@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Jaws
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Armature
+    m_Weight: 1
+  - m_Path: Armature/jawbase.L
+    m_Weight: 1
+  - m_Path: Armature/jawbase.L/jawmain.L
+    m_Weight: 1
+  - m_Path: Armature/jawbase.L/jawmain.L/jawmain.L_end
+    m_Weight: 1
+  - m_Path: Armature/jawbase.R
+    m_Weight: 1
+  - m_Path: Armature/jawbase.R/jawmain.R
+    m_Weight: 1
+  - m_Path: Armature/jawbase.R/jawmain.R/jawmain.R_end
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.L
+    m_Weight: 0
+  - m_Path: Armature/lowerleg.L/lowestleg.L
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.L/lowestleg.L/hand.L
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.L/lowestleg.L/hand.L/hand.L_end
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.R
+    m_Weight: 0
+  - m_Path: Armature/lowerleg.R/lowestleg.R
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.R/lowestleg.R/hand.R
+    m_Weight: 1
+  - m_Path: Armature/lowerleg.R/lowestleg.R/hand.R/hand.R_end
+    m_Weight: 1
+  - m_Path: Armature/root
+    m_Weight: 1
+  - m_Path: Armature/root/upperleg.L
+    m_Weight: 1
+  - m_Path: Armature/root/upperleg.L/upperleg.L_end
+    m_Weight: 1
+  - m_Path: Armature/root/upperleg.R
+    m_Weight: 1
+  - m_Path: Armature/root/upperleg.R/upperleg.R_end
+    m_Weight: 1
+  - m_Path: Eyes
+    m_Weight: 0
+  - m_Path: Jaw
+    m_Weight: 1
+  - m_Path: Jaw.001
+    m_Weight: 1
+  - m_Path: Legs
+    m_Weight: 0

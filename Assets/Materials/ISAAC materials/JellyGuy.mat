@@ -152,7 +152,7 @@ Material:
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
     - _ConvertFromRoughness: 0
-    - _Cull: 2
+    - _Cull: 0
     - _Cutoff: 0.5
     - _Darken: 0
     - _DetailAlbedoMapScale: 1
