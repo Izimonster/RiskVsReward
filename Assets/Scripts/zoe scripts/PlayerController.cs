@@ -26,6 +26,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float strideLeadMultiplier = 0.5f;
     
     [Header("Not Leg Stuff")]
+    private InputSystem_Actions playerInput;
     public GameManager gameManager;
     public float moveSpeed = 5f;
     [SerializeField] private float acceleration = 40f;
@@ -46,6 +47,13 @@ public class PlayerController : MonoBehaviour
     private float currentEasingDistance;
 
     public DialogueDriver dialogueDriver;
+
+    private void Awake()
+    {
+
+        playerInput = new InputSystem_Actions();
+        playerInput.Enable();
+    }
 
     void Start()
     {
@@ -68,46 +76,16 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        if (!gameManager.isPlaying)
-        {
-            moveInput = Vector2.zero;
-            UpdateLegs();
-            return;
-        }
 
-        float horizontal = 0f;
-        float vertical = 0f;
-
-        if (Keyboard.current.aKey.isPressed)
-        {
-            horizontal = -1f;
-            playerAudio.PlayOneShot(movementSound, 1.0f);
-        }
-
-        if (Keyboard.current.dKey.isPressed)
-        {
-            horizontal = 1f;
-            playerAudio.PlayOneShot(movementSound, 1.0f);
-        }
-
-        if (Keyboard.current.sKey.isPressed)
-        {
-            vertical = -1f;
-            playerAudio.PlayOneShot(movementSound, 1.0f);
-        }
-
-        if (Keyboard.current.wKey.isPressed)
-        {
-            vertical = 1f;
-            playerAudio.PlayOneShot(movementSound, 1.0f);
-        }
-
-        moveInput = new Vector2(horizontal, vertical);
         UpdateLegs();
     }
 
     void FixedUpdate()
     {
+        Vector2 movementVector = playerInput.Player.Move.ReadValue<Vector2>();
+
+        Debug.Log(movementVector);
+        moveInput = movementVector;
         movement = new Vector3(moveInput.x, 0f, moveInput.y).normalized;
 
         Vector3 currentVel = rb.linearVelocity;

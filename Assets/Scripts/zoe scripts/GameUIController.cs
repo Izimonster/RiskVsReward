@@ -81,6 +81,7 @@ public class GameUIController : MonoBehaviour
             gameOverPanel.SetActive(next == GameState.GameOver);
         if (howToPlayPanel != null)
             howToPlayPanel.SetActive(false);
+        
     }
 
     public void PlayGame()
