@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1f8159667a79ef84ab65ad58ff646f39
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Clips/SoundClipPlaybackState.cs
+  uploadId: 1032194

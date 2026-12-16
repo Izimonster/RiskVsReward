@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2da52a2a811e42da879c6c92f6f8b862
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Febucci.DialogueSoundsTk.Samples.asmdef
+  uploadId: 1032194

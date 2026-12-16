@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd7a9a173ab93644a1354179a7987ab, type: 3}
+  m_Name: VillagerSkeptical
+  m_EditorClassIdentifier: Febucci.DialogueSoundsTk.Runtime::Febucci.DialogueSounds.SoundClips.SoundClipAsset
+  clip:
+    rid: 7574287624375894021
+  references:
+    version: 2
+    RefIds:
+    - rid: 7574287624375894021
+      type: {class: SelectorSoundClip, ns: Febucci.DialogueSounds.SoundClips, asm: Febucci.DialogueSoundsTk.Runtime}
+      data:
+        settings:
+          sharedSettings: {fileID: 0}
+          bound:
+            useRandomVolumeRange: 1
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -3.235244
+            _volumeRangeMaxDecibels: -2.058135
+            useRandomPitchRange: 1
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -12
+            _pitchRangeMaxSemitones: -1.379333
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        clips:
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 2a647d7290bafb047abdd4487bf6f313, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 1af3e03b72017554daafddb232b07f1f, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 1e521c31607ec7445b1999e15a2c1f87, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        - delay: 0
+          audioClip: {fileID: 8300000, guid: 73c7dbffb06c3354da2e2a55c366c6f2, type: 3}
+          sharedClip: {fileID: 0}
+          settings:
+            useRandomVolumeRange: 0
+            volumeDecibels: 0
+            _volumeRangeMinDecibels: -0.9151498
+            _volumeRangeMaxDecibels: 0
+            useRandomPitchRange: 0
+            pitchSemitones: 0
+            _pitchRangeMinSemitones: -0.888007
+            _pitchRangeMaxSemitones: 0.8446719
+            skipIfRunning: 0
+            cooldownPeriod: 0
+            cooldown: 0
+        mode: 2
+        clipWeights:
+        - 1
+        - 1
+        - 1
+        - 1

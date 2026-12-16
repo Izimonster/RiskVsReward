@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 12e7f8e50a7e5e843ae331a3f85ddf56
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Keyboards/04
+    Typewriter Classic.asset
+  uploadId: 1032194

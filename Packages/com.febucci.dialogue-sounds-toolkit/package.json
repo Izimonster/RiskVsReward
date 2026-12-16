@@ -1,0 +1,21 @@
+{
+  "author": {
+    "name": "Febucci",
+    "url": "https://www.febucci.com"
+  },
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "description": "Dialogue Sounds",
+  "displayName": "Dialogue Sounds by Febucci",
+  "name": "com.febucci.dialogue-sounds-toolkit",
+  "samples": [
+    {
+      "description": "Ready-to-play scenes covering the essentials of Dialogue Sounds",
+      "displayName": "Quick Start",
+      "path": "Samples~/QuickStart"
+    }
+  ],
+  "unity": "6000.1",
+  "version": "1.2.0"
+}

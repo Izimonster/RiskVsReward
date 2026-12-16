@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: abde422107d6e394f895fcabf3f69eb1
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Settings/PlaySettingsBaseScriptable.cs
+  uploadId: 1032194

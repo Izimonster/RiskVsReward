@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 32ff41e308194d78ab7ea38a8363e8ab
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/Custom/FlangeAudioEffectScriptable.cs
+  uploadId: 1032194

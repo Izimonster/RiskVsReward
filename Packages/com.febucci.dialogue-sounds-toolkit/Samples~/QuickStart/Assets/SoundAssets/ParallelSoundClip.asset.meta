@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c5c2d3ef2d36b6428b7e84358ebafb1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Assets/SoundAssets/ParallelSoundClip.asset
+  uploadId: 1032194

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 7309e699d96540479895a71ff1f3dd77
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Clips/SoundClipSourceField.cs
+  uploadId: 1032194

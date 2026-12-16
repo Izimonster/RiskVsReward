@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b0a69b06423701b4c8ea8a936a0d63eb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Assets/TilePalettes/tilemap_packed_4.asset
+  uploadId: 1032194

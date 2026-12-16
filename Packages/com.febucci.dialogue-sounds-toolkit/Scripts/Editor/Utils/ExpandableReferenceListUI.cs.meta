@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 3f4c2ca6ea1b4d67ab9b9b508276805c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Utils/ExpandableReferenceListUI.cs
+  uploadId: 1032194

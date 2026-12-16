@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fad584317c534f2898ea798089be9514
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Complex/02 Robot
+    UI Layer.asset
+  uploadId: 1032194

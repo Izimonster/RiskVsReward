@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5bd52e5063c864d4197317ac9f5cd555
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/00
+    - Welcome.unity
+  uploadId: 1032194

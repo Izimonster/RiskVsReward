@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bcf4883a1c894ed5937e2624154b7f67
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Editor/Conditions/CharacterConditionsDataPropertyDrawer.cs
+  uploadId: 1032194

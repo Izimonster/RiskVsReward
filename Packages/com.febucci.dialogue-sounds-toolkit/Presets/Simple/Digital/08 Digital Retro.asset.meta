@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ddc9ae1539899fa489734acc0195e0c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Digital/08
+    Digital Retro.asset
+  uploadId: 1032194

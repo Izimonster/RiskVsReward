@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0055820795df8b34599bd51de689e545
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Samples~/QuickStart/Assets/Prefabs/Tree.prefab
+  uploadId: 1032194

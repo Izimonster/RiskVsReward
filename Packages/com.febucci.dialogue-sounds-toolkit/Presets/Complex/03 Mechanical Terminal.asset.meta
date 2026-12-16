@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8e34b10fd2d04cb2958041e92c08aee9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Complex/03 Mechanical
+    Terminal.asset
+  uploadId: 1032194

@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: d73825c2f4ec42efbd57b9cc4e9c5992
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Effects/Built
+    in/ReverbAudioEffectScriptable.cs
+  uploadId: 1032194

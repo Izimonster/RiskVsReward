@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d445ccd7339442b9bab1281ec362b7a7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Complex/01 TEST.asset
+  uploadId: 1032194

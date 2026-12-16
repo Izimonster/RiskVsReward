@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d330f10ada79d174daf5122719448e6b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Bubble/03
+    Bubble Big.asset
+  uploadId: 1032194

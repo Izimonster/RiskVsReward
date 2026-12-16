@@ -1,0 +1,32 @@
+{
+    "name": "Febucci.DialogueSoundsTk.Samples",
+    "rootNamespace": "",
+    "references": [
+        "Unity.TextMeshPro",
+        "Febucci.DialogueSoundsTk.Runtime",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "FEBUCCI_DIALOGUE_SOUNDS_AUDIO_PRESENT",
+        "FEBUCCI_DIALOGUE_SOUNDS_INPUT_SYSTEM_PRESENT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.modules.audio",
+            "expression": "1.0.0",
+            "define": "FEBUCCI_DIALOGUE_SOUNDS_AUDIO_PRESENT"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "FEBUCCI_DIALOGUE_SOUNDS_INPUT_SYSTEM_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}

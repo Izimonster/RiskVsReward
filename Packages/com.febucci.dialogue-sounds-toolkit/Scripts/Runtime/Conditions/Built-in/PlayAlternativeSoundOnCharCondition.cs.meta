@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: dfa1da99d7cc47c793135d888629b07d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Conditions/Built-in/PlayAlternativeSoundOnCharCondition.cs
+  uploadId: 1032194

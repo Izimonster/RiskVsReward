@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1a87d01e2deadb746accc89534f5ddb9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Presets/Simple/Clicks/08
+    Clicks Medium.asset
+  uploadId: 1032194

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 942f61092c9591f44bdf620b7d492f77
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308175
+  packageName: Dialogue Sounds Toolkit
+  packageVersion: 1.0
+  assetPath: Packages/com.febucci.dialogue-sounds-toolkit/Scripts/Runtime/Clips/ReferenceEqualityComparer.cs
+  uploadId: 1032194

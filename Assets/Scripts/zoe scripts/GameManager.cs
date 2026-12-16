@@ -4,13 +4,9 @@ using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
+    public GameUIController gameUI;
     public int targetScore = 14;
     public int startingAttempts = 5;
-
-    public TMP_Text collectiblesText;
-    public TMP_Text attemptsText;
-    public TMP_Text instructionsText;
-    public TMP_Text statusText;
 
     private int currentScore = 0;
     private int currentAttempts;
@@ -22,8 +18,6 @@ public class GameManager : MonoBehaviour
         currentAttempts = startingAttempts;
 
         UpdateUI();
-
-        statusText.text = "";
     }
 
     public void AddScore()
@@ -50,17 +44,16 @@ public class GameManager : MonoBehaviour
 
     void UpdateUI()
     {
-        collectiblesText.text = "Collectibles Turned In: " + currentScore + " / " + targetScore;
-        attemptsText.text = "Attempts Remaining: " + currentAttempts;
+        gameUI.PlayingUI(currentScore, targetScore, currentAttempts);
 
         if(!isPlaying && currentScore == targetScore)
         {
-            statusText.text = "YOU WIN!!!";
+            gameUI.TriggerGameOver(true);
         }
 
         if(!isPlaying && currentAttempts == 0)
         {
-            statusText.text = "You lose...";
+            gameUI.TriggerGameOver(false);
         }
     }
 
