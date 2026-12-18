@@ -54,6 +54,7 @@ public class PlayerController : MonoBehaviour
         playerInput = new InputSystem_Actions();
         playerInput.Enable();
     }
+    private void OnDisable() => playerInput.Player.Disable();
 
     void Start()
     {

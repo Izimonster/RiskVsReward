@@ -28,10 +28,6 @@ public class GameUIController : MonoBehaviour
     public Image emptyHeartFour;
     public Image emptyHeartFive;
 
-    public Image collectible1;
-    public Image collectible2;
-    public Image collectible3;
-
     public Image winBug;
     public Image loseBug;
 
@@ -40,6 +36,7 @@ public class GameUIController : MonoBehaviour
     private bool showingInstructions;
 
     public List<GameObject> stuffToEnableWhenTheGameStarts;
+    private InputSystem_Actions playerInput;
     void Awake()
     {
         // Pause before the first physics update in this scene.
@@ -52,27 +49,34 @@ public class GameUIController : MonoBehaviour
         emptyHeartFour.enabled = false;
         emptyHeartFive.enabled = false;
 
-        collectible1.enabled = false;
-        collectible2.enabled = false;
-        collectible3.enabled = false;
-
         winBug.enabled = false;
         loseBug.enabled = false;
+
+        playerInput = new InputSystem_Actions();
+        
+        playerInput.UI.Enable();
     }
     void Update()
     {
-        if (Keyboard.current == null ||
-        !Keyboard.current.escapeKey.wasPressedThisFrame)
-            return;
-        if (showingInstructions) CloseHowToPlay();
-        else if (state == GameState.Playing) PauseGame();
-        else if (state == GameState.Paused) ResumeGame();
+        if (playerInput.UI.Cancel.WasCompletedThisFrame())
+        {
+            if (showingInstructions) CloseHowToPlay();
+            else if (state == GameState.Playing) PauseGame();
+            else if (state == GameState.Paused) ResumeGame();
+        }
     }
     void SetState(GameState next)
     {
         state = next;
         showingInstructions = false;
         Time.timeScale = next == GameState.Playing ? 1f : 0f;
+        if (state == GameState.Playing)
+        {
+            foreach (GameObject inst in stuffToEnableWhenTheGameStarts)
+            {
+                inst.SetActive(true);
+            }
+        }
         if (mainMenuPanel != null)
             mainMenuPanel.SetActive(next == GameState.Menu);
         if (pausePanel != null)
@@ -87,11 +91,6 @@ public class GameUIController : MonoBehaviour
     public void PlayGame()
     {
         SetState(GameState.Playing);
-        foreach (GameObject inst in stuffToEnableWhenTheGameStarts)
-        {
-            inst.SetActive(true);
-        }
-        
     }
     public void PauseGame()
     {
@@ -168,40 +167,6 @@ public class GameUIController : MonoBehaviour
             emptyHeartOne.enabled = true;
         }
     }
-
-    public void UpdateCollectible(bool updateType)
-    {
-        if (updateType)
-        {
-            if(collectible1.enabled == false)
-            {
-                collectible1.enabled = true;
-            }
-            else if(collectible2.enabled == false)
-            {
-                collectible2.enabled = true;
-            }
-            else if(collectible3.enabled == false)
-            {
-                collectible3.enabled = true;
-            }
-        }
-        if (!updateType)
-        {
-            if(collectible3.enabled == true)
-            {
-                collectible3.enabled = false;
-            }
-            else if(collectible2.enabled == true)
-            {
-                collectible2.enabled = false;
-            }
-            else if(collectible1.enabled == true)
-            {
-                collectible1.enabled = false;
-            }
-        }
-    }
     public void QuitGame()
     {
 #if UNITY_EDITOR
@@ -210,4 +175,5 @@ public class GameUIController : MonoBehaviour
 Application.Quit();
 #endif
     }
+    private void OnDisable() => playerInput.UI.Disable();
 }

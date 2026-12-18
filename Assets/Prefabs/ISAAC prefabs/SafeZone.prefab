@@ -449,7 +449,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: test
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c08b1e7a01c5d2446bd3903500a3b45d, type: 2}
   m_sharedMaterial: {fileID: -3199951266066623504, guid: c08b1e7a01c5d2446bd3903500a3b45d, type: 2}
@@ -686,7 +686,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0018535859
+      value: 1.26
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalPosition.z
@@ -726,31 +726,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8045183776714373452, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 13.952365
+      value: 11.338597
       objectReference: {fileID: 0}
     - target: {fileID: -8045183776714373452, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -51.825317
+      value: -51.089073
       objectReference: {fileID: 0}
     - target: {fileID: -8045183776714373452, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -17.04981
+      value: -13.688583
       objectReference: {fileID: 0}
     - target: {fileID: -5938283499925459121, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -20.736582
+      value: -23.681732
       objectReference: {fileID: 0}
     - target: {fileID: -5938283499925459121, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -24.79005
+      value: -30.057775
       objectReference: {fileID: 0}
     - target: {fileID: -5938283499925459121, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 51.956425
+      value: 65.8297
       objectReference: {fileID: 0}
     - target: {fileID: -5485424551399472088, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -5485424551399472088, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -762,15 +762,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1102604833839650955, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 13.952373
+      value: 11.338592
       objectReference: {fileID: 0}
     - target: {fileID: -1102604833839650955, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -128.17468
+      value: -128.91092
       objectReference: {fileID: 0}
     - target: {fileID: -1102604833839650955, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 17.049809
+      value: 13.688588
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_Name
@@ -778,15 +778,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2353609532646841502, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -20.736584
+      value: -23.681736
       objectReference: {fileID: 0}
     - target: {fileID: 2353609532646841502, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 24.790054
+      value: 30.057796
       objectReference: {fileID: 0}
     - target: {fileID: 2353609532646841502, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -51.956425
+      value: -65.8297
+      objectReference: {fileID: 0}
+    - target: {fileID: 3993289173392515191, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.96
+      objectReference: {fileID: 0}
+    - target: {fileID: 3993289173392515191, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.02
       objectReference: {fileID: 0}
     - target: {fileID: 5549576079625293877, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       propertyPath: m_TagString
@@ -819,6 +827,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2659370684436198153}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6993666931869847145}
     - targetCorrespondingSourceObject: {fileID: -3133498875991405556, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7301662178028779360}
@@ -844,6 +855,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   dialogueCooldown: 500
+--- !u!95 &6993666931869847145
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3501267392743369221}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 84328ac9f45995449b5b48fca054bed7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &4313551826496532671 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b22395b014dff7c4ca7e4aa1c6fab2af, type: 3}
